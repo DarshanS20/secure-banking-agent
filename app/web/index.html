@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10261f" />
+    <meta
+      name="description"
+      content="A minimal authenticated chat client for testing the Agentic RAG Banking API."
+    />
+    <meta property="og:title" content="Rho Support Lab" />
+    <meta
+      property="og:description"
+      content="Test authorized banking conversations and guarded actions."
+    />
+    <meta property="og:type" content="website" />
+    <title>Rho Support Lab</title>
+    <link rel="stylesheet" href="/assets/styles.css" />
+    <script src="/assets/app.js" defer></script>
+  </head>
+  <body>
+    <main class="shell">
+      <section id="login-view" class="login-view" aria-labelledby="login-title">
+        <div class="brand-mark" aria-hidden="true">R</div>
+        <p class="eyebrow">Agentic banking sandbox</p>
+        <h1 id="login-title">Rho Support Lab</h1>
+        <p class="lede">
+          Sign in with your local demo account, or continue as a guest for
+          public banking information only.
+        </p>
+
+        <form id="login-form" class="login-form">
+          <label for="username-input">Username</label>
+          <input
+            id="username-input"
+            name="username"
+            type="text"
+            autocomplete="username"
+            spellcheck="false"
+            placeholder="demo-customer"
+            required
+          />
+          <label for="password-input">Password</label>
+          <input
+            id="password-input"
+            name="password"
+            type="password"
+            autocomplete="current-password"
+            placeholder="Enter password"
+            required
+          />
+          <button id="login-button" class="primary-button" type="submit">
+            Sign in
+          </button>
+          <button id="guest-button" class="guest-button" type="button">
+            Continue as guest
+          </button>
+        </form>
+
+        <p id="login-error" class="form-error" role="alert" hidden></p>
+        <p class="login-note">
+          Sessions stay in this browser tab and are cleared when you sign out.
+        </p>
+      </section>
+
+      <section id="chat-view" class="chat-view" aria-labelledby="chat-title" hidden>
+        <header class="chat-header">
+          <div class="brand-lockup">
+            <div class="brand-mark brand-mark-small" aria-hidden="true">R</div>
+            <div>
+              <p class="eyebrow">Authorized assistant</p>
+              <h1 id="chat-title">Rho Support</h1>
+            </div>
+          </div>
+
+          <div class="session-area">
+            <div class="session-copy">
+              <span id="principal-name" class="principal-name"></span>
+              <div id="role-list" class="role-list" aria-label="Effective roles"></div>
+            </div>
+            <div class="session-buttons">
+              <button id="new-chat-button" class="quiet-button" type="button">
+                New chat
+              </button>
+              <button id="sign-out-button" class="quiet-button" type="button">
+                Sign out
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <div id="messages" class="messages" aria-live="polite" aria-label="Conversation">
+          <section id="empty-state" class="empty-state">
+            <div class="assistant-seal" aria-hidden="true">R</div>
+            <h2>How can I help?</h2>
+            <p>
+              Ask about banking products and policies. Sign in to inspect your
+              accounts or use customer banking tools.
+            </p>
+            <div class="suggestions" aria-label="Suggested prompts">
+              <button type="button" data-prompt="What should I do if my debit card is stolen?">
+                Lost-card guidance
+              </button>
+              <button
+                type="button"
+                data-authenticated-only
+                data-prompt="Show me my bank accounts."
+                hidden
+              >
+                View my accounts
+              </button>
+              <button
+                type="button"
+                data-authenticated-only
+                data-prompt="Help me freeze my debit card."
+                hidden
+              >
+                Freeze a card
+              </button>
+            </div>
+          </section>
+        </div>
+
+        <p id="chat-status" class="chat-status" role="status"></p>
+
+        <form id="composer-form" class="composer-form">
+          <label class="sr-only" for="message-input">Message Rho Support</label>
+          <textarea
+            id="message-input"
+            rows="1"
+            maxlength="10000"
+            placeholder="Message Rho Support…"
+            required
+          ></textarea>
+          <button id="send-button" class="send-button" type="submit" aria-label="Send message">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+        </form>
+
+        <footer class="chat-footer">
+          <span>Guests can access public banking knowledge only.</span>
+          <span>Payments and transfers require confirmation.</span>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>

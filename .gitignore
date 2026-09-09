@@ -1,0 +1,63 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+# Local tooling and generated output
+.vscode/
+.DS_Store
+/artifacts/
+
+# Local-only folders requested for exclusion
+/tests/
+/vendor/
+
+# Local-only retriever experiments, evaluations, and benchmark tooling
+/app/evaluation/
+/app/schemas/benchmark.py
+/requirements-benchmarks.txt
+/requirements-dev.txt
+/pytest.ini
+/.coverage
+/.coverage.*
+/htmlcov/
+/coverage.xml
+/test-results/
+/comparisons/
+/benchmarks/
+/experiments/
+**/test_*.py
+**/*_test.py
+**/conftest.py
+/LOCAL_EVALUATION.md
+/knowledge-access-audit.json
+
+# Upstream assets used only by local benchmark runs
+/third_party/tau_banking/data/tasks/
+/third_party/tau_banking/data/prompts/
+/third_party/tau_banking/prompts/
+
+# third_party/ is required application source and must remain included.
+/infra
+# Historical retrieval comparison reports (local only)
+/artifacts/bm25_tuning/
+/artifacts/hybrid_matrix/
+/artifacts/hybrid_qwen/
+/artifacts/hybrid_retrieval/
+
+# Ship the container preflight regression tests; other local tests stay excluded.
+!/tests/
+/tests/*
+!/tests/docker/
+!/tests/docker/test_docker_preflight.py
+
+# Only application startup/setup scripts belong in Git.
+# Benchmarks, audits, token helpers, and other local utilities stay local.
+/scripts/*
+!/scripts/run_local.sh
+!/scripts/run_ollama_docker.sh
+!/scripts/docker_preflight.py
+!/scripts/migrate_authorization.py
+!/scripts/provision_user.py
+!/scripts/ingest_pgvector.py
