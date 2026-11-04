@@ -18,10 +18,12 @@ class ModelResponseRouter:
 
     def __call__(
         self, state: AgentGraphState
-    ) -> Literal["execute_tools", "tool_limit", "__end__"]:
+    ) -> Literal["execute_tools", "tool_limit", "call_model", "__end__"]:
         """Inspect only the latest model response; this function executes nothing."""
         if state["status"] is ChatStatus.UNABLE:
             return END
+        if state.get("model_retry"):
+            return "call_model"
 
         response = state["messages"][-1]
         if not isinstance(response, AIMessage) or not requested_calls(response):

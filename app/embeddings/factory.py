@@ -7,34 +7,23 @@ from langchain_core.embeddings import Embeddings
 
 def build_embeddings(
     *,
-    provider: Literal["ollama", "gemini"],
+    provider: Literal["openai"],
     model_name: str,
     dimensions: int,
-    ollama_base_url: str | None = None,
-    gemini_api_key: str | None = None,
-    gemini_max_retries: int = 5,
+    openai_api_key: str | None = None,
+    openai_base_url: str | None = None,
     embedding_batch_size: int = 8,
 ) -> Embeddings:
-    if provider == "ollama":
-        if not ollama_base_url:
-            raise ValueError("Ollama embeddings require a base URL")
-        from app.embeddings.ollama import build_ollama_embeddings
+    if provider == "openai":
+        if not openai_api_key:
+            raise ValueError("OpenAI embeddings require OPENAI_API_KEY")
+        from app.embeddings.openai import OpenAIEmbeddings
 
-        return build_ollama_embeddings(
+        return OpenAIEmbeddings(
             model_name,
-            base_url=ollama_base_url,
+            api_key=openai_api_key,
+            base_url=openai_base_url,
             dimensions=dimensions,
-        )
-    if provider == "gemini":
-        if not gemini_api_key:
-            raise ValueError("Gemini embeddings require GEMINI_API_KEY")
-        from app.embeddings.gemini import GeminiEmbeddings
-
-        return GeminiEmbeddings(
-            model_name,
-            api_key=gemini_api_key,
-            dimensions=dimensions,
-            max_retries=gemini_max_retries,
             batch_size=embedding_batch_size,
         )
     raise ValueError(f"Unsupported embedding provider: {provider}")

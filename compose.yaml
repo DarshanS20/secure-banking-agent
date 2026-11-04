@@ -4,8 +4,6 @@ x-application: &application
   env_file: .env
   environment:
     DATABASE_URL: postgresql://postgres:postgres@postgres:5432/agentic_rag
-    OLLAMA_BASE_URL: http://host.docker.internal:${DOCKER_OLLAMA_PORT:-11435}
-    GEMINI_API_KEY: ${GEMINI_API_KEY:-}
   init: true
   depends_on:
     postgres:

@@ -1,0 +1,7129 @@
+{
+ "doc_bank_accounts_bank_accounts_(general)_001": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "account_opening",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "account_opening",
+  "scope": [
+   "checking",
+   "personal"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_002": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "account_opening",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "account_opening",
+  "scope": [
+   "savings",
+   "personal"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_003": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "account_opening",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "account_opening",
+  "scope": [
+   "checking",
+   "business"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_004": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "account_opening",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "account_opening",
+  "scope": [
+   "savings",
+   "business"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_005": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "account_closing",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "account_closing",
+  "scope": [
+   "checking",
+   "personal"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_006": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "account_closing",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "account_closing",
+  "scope": [
+   "savings",
+   "personal"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_007": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "account_closing",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "account_closing",
+  "scope": [
+   "checking",
+   "business"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_008": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "account_closing",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "account_closing",
+  "scope": [
+   "savings",
+   "business"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_009": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "account_information",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "account_information",
+  "scope": []
+ },
+ "doc_bank_accounts_bank_accounts_(general)_010": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "funds_transfer",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "funds_transfer",
+  "scope": []
+ },
+ "doc_bank_accounts_bank_accounts_(general)_011": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "check_deposit",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "check_deposit",
+  "scope": []
+ },
+ "doc_bank_accounts_bank_accounts_(general)_012": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "apy_boost",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "apy_boost",
+  "scope": [
+   "checking",
+   "savings"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_013": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "account_promotion",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "account_promotion",
+  "scope": [
+   "checking",
+   "business"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_014": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "account_promotion",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "account_promotion",
+  "scope": [
+   "checking",
+   "business"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_015": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "account_promotion",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "account_promotion",
+  "scope": [
+   "savings",
+   "business"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_016": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "account_promotion",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "account_promotion",
+  "scope": [
+   "savings",
+   "business"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_017": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "credits_and_rebates",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "credits_and_rebates",
+  "scope": [
+   "checking"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_018": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "transaction_history",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "transaction_history",
+  "scope": []
+ },
+ "doc_bank_accounts_bank_accounts_(general)_019": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "statement_issue",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "statement_issue",
+  "scope": []
+ },
+ "doc_bank_accounts_bank_accounts_(general)_020": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "account_closing",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "account_closing",
+  "scope": []
+ },
+ "doc_bank_accounts_bank_accounts_(general)_021": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "transaction_history",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "transaction_history",
+  "scope": []
+ },
+ "doc_bank_accounts_bank_accounts_(general)_022": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "funds_transfer",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "funds_transfer",
+  "scope": []
+ },
+ "doc_bank_accounts_bank_accounts_(general)_023": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "debit_card_servicing",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "debit_card_servicing",
+  "scope": [
+   "debit_card"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_024": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "debit_card_servicing",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "debit_card_servicing",
+  "scope": [
+   "debit_card"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_025": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "debit_card_servicing",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "debit_card_servicing",
+  "scope": [
+   "debit_card"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_026": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "debit_card_servicing",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "debit_card_servicing",
+  "scope": [
+   "debit_card"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_027": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "debit_card_servicing",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "debit_card_servicing",
+  "scope": [
+   "debit_card"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_028": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "debit_card_servicing",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "debit_card_servicing",
+  "scope": [
+   "debit_card"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_029": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "debit_card_servicing",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "debit_card_servicing",
+  "scope": [
+   "debit_card"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_030": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "lost_stolen_card",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "lost_stolen_card",
+  "scope": []
+ },
+ "doc_bank_accounts_bank_accounts_(general)_031": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "debit_dispute",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "debit_dispute",
+  "scope": [
+   "debit_card"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_032": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "provisional_credit",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "provisional_credit",
+  "scope": [
+   "debit_card"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_033": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "debit_dispute",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "debit_dispute",
+  "scope": []
+ },
+ "doc_bank_accounts_bank_accounts_(general)_034": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "debit_dispute",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "debit_dispute",
+  "scope": []
+ },
+ "doc_bank_accounts_bank_accounts_(general)_035": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "debit_dispute",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "debit_dispute",
+  "scope": [
+   "debit_card",
+   "checking"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_036": {
+  "aspect": "security",
+  "audience": "customer",
+  "entity": "debit_dispute",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "debit_dispute",
+  "scope": [
+   "debit_card"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_037": {
+  "aspect": "security",
+  "audience": "customer",
+  "entity": "regulation_e",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "regulation_e",
+  "scope": [
+   "debit_card"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_039": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "debit_card_servicing",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "debit_card_servicing",
+  "scope": [
+   "debit_card"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_040": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "debit_card_servicing",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "debit_card_servicing",
+  "scope": [
+   "debit_card"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_041": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "pin_lock_fraud",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "pin_lock_fraud",
+  "scope": []
+ },
+ "doc_bank_accounts_bank_accounts_(general)_042": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "human_agent_transfer",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "human_agent_transfer",
+  "scope": []
+ },
+ "doc_bank_accounts_bank_accounts_(general)_043": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "credits_and_rebates",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "credits_and_rebates",
+  "scope": [
+   "savings"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_044": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "interest_discrepancy",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "interest_discrepancy",
+  "scope": []
+ },
+ "doc_bank_accounts_bank_accounts_(general)_045": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "apy_boost",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "apy_boost",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_046": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "apy_boost",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "apy_boost",
+  "scope": [
+   "checking"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_047": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "referral_program",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "referral_program",
+  "scope": [
+   "checking"
+  ]
+ },
+ "doc_bank_accounts_bank_accounts_(general)_048": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "referral_program",
+  "entity_kind": "process",
+  "group": "bank_account",
+  "label_status": "inferred",
+  "process": "referral_program",
+  "scope": [
+   "checking"
+  ]
+ },
+ "doc_business_checking_accounts_beige_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "beige",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_beige_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "beige",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_beige_003": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "beige",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_beige_004": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "beige",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_beige_005": {
+  "aspect": "security",
+  "audience": "customer",
+  "entity": "beige",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_beige_006": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "beige",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_beige_007": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "beige",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_beige_008": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "beige",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_beige_009": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "beige",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_beige_010": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "beige",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_beige_011": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "beige",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_beige_012": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "beige",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_cobalt_blue_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "cobalt_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_cobalt_blue_002": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "cobalt_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_cobalt_blue_003": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "cobalt_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_cobalt_blue_004": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "cobalt_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_cobalt_blue_005": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "cobalt_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_cobalt_blue_006": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "cobalt_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_cobalt_blue_007": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "cobalt_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_cobalt_blue_008": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "cobalt_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_cobalt_blue_009": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "cobalt_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_cobalt_blue_010": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "cobalt_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_hunter_green_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "hunter_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_hunter_green_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "hunter_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_hunter_green_003": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "hunter_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_hunter_green_004": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "hunter_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_hunter_green_005": {
+  "aspect": "security",
+  "audience": "customer",
+  "entity": "hunter_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_hunter_green_006": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "hunter_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_hunter_green_007": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "hunter_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_hunter_green_008": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "hunter_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_hunter_green_009": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "hunter_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_hunter_green_010": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "hunter_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_lime_green_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "lime_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_lime_green_002": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "lime_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_lime_green_003": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "lime_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_lime_green_004": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "lime_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_lime_green_005": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "lime_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_lime_green_006": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "lime_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_lime_green_007": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "lime_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_lime_green_008": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "lime_green",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_navy_blue_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "navy_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_navy_blue_002": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "navy_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_navy_blue_003": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "navy_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_navy_blue_004": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "navy_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_navy_blue_005": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "navy_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_navy_blue_006": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "navy_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_navy_blue_007": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "navy_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_navy_blue_008": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "navy_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_navy_blue_009": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "navy_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_sky_blue_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "sky_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_sky_blue_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "sky_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_sky_blue_003": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "sky_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_sky_blue_004": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "sky_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_sky_blue_005": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "sky_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_sky_blue_006": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "sky_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_sky_blue_007": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "sky_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_sky_blue_008": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "sky_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_sky_blue_009": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "sky_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_sky_blue_010": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "sky_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_true_blue_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "true_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_true_blue_002": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "true_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_true_blue_003": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "true_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_true_blue_004": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "true_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_true_blue_005": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "true_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_true_blue_006": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "true_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_true_blue_007": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "true_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_true_blue_008": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "true_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_true_blue_009": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "true_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_true_blue_010": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "true_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_true_blue_011": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "true_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_world_blue_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "world_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_world_blue_002": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "world_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_world_blue_003": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "world_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_world_blue_004": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "world_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_world_blue_005": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "world_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_world_blue_006": {
+  "aspect": "security",
+  "audience": "customer",
+  "entity": "world_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_world_blue_007": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "world_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_world_blue_008": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "world_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_checking_accounts_world_blue_009": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "world_blue",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_bronze_rewards_card_001": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_bronze_rewards_card_002": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_bronze_rewards_card_003": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_bronze_rewards_card_004": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_bronze_rewards_card_005": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "business_bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_bronze_rewards_card_006": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "business_bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_bronze_rewards_card_007": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_bronze_rewards_card_008": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_bronze_rewards_card_009": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_bronze_rewards_card_010": {
+  "aspect": "promotion",
+  "audience": "customer",
+  "entity": "business_bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_bronze_rewards_card_011": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_gold_rewards_card_001": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_gold_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_gold_rewards_card_002": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_gold_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_gold_rewards_card_003": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "business_gold_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_gold_rewards_card_004": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_gold_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_gold_rewards_card_005": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_gold_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_gold_rewards_card_006": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_gold_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_gold_rewards_card_007": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "business_gold_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_gold_rewards_card_008": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_gold_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_gold_rewards_card_009": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_gold_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_gold_rewards_card_010": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_gold_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_platinum_rewards_card_001": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_platinum_rewards_card_002": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_platinum_rewards_card_003": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "business_platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_platinum_rewards_card_004": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_platinum_rewards_card_005": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_platinum_rewards_card_006": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_platinum_rewards_card_007": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "business_platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_platinum_rewards_card_008": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "business_platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_platinum_rewards_card_009": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_platinum_rewards_card_010": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_platinum_rewards_card_011": {
+  "aspect": "promotion",
+  "audience": "customer",
+  "entity": "business_platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_platinum_rewards_card_012": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_silver_rewards_card_001": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "business_silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_silver_rewards_card_002": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_silver_rewards_card_003": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "business_silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_silver_rewards_card_004": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "business_silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_silver_rewards_card_005": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_silver_rewards_card_006": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_silver_rewards_card_007": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_silver_rewards_card_008": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_silver_rewards_card_009": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "business_silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_silver_rewards_card_010": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_silver_rewards_card_011": {
+  "aspect": "promotion",
+  "audience": "customer",
+  "entity": "business_silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_silver_rewards_card_012": {
+  "aspect": "promotion",
+  "audience": "customer",
+  "entity": "business_silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_business_silver_rewards_card_013": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "business_silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_green_rewards_card_001": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "green_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_green_rewards_card_002": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "green_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_green_rewards_card_003": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "green_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_green_rewards_card_004": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "green_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_green_rewards_card_005": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "green_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_green_rewards_card_006": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "green_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_green_rewards_card_007": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "green_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_green_rewards_card_008": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "green_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_green_rewards_card_009": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "green_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_green_rewards_card_010": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "green_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_silver_zoom_card_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "silver_zoom_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_silver_zoom_card_002": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "silver_zoom_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_silver_zoom_card_003": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "silver_zoom_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_silver_zoom_card_004": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "silver_zoom_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_silver_zoom_card_005": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "silver_zoom_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_silver_zoom_card_006": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "silver_zoom_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_silver_zoom_card_007": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "silver_zoom_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_silver_zoom_card_008": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "silver_zoom_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_silver_zoom_card_009": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "silver_zoom_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_silver_zoom_card_010": {
+  "aspect": "promotion",
+  "audience": "customer",
+  "entity": "silver_zoom_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_silver_zoom_card_011": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "silver_zoom_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_silver_zoom_card_012": {
+  "aspect": "promotion",
+  "audience": "customer",
+  "entity": "silver_zoom_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_silver_zoom_card_013": {
+  "aspect": "promotion",
+  "audience": "customer",
+  "entity": "silver_zoom_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_virtual_card_management_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_virtual_card_management_002": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_virtual_card_management_003": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_virtual_card_management_004": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_virtual_card_management_005": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_virtual_card_management_006": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_virtual_card_management_007": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_virtual_card_management_008": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_virtual_card_management_009": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_credit_cards_virtual_card_management_010": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_automatic_sweep_program_001": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "automatic_sweep_program",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_automatic_sweep_program_002": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "automatic_sweep_program",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_automatic_sweep_program_003": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "automatic_sweep_program",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_automatic_sweep_program_004": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "automatic_sweep_program",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_automatic_sweep_program_005": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "automatic_sweep_program",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_automatic_sweep_program_006": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "automatic_sweep_program",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_automatic_sweep_program_007": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "automatic_sweep_program",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_automatic_sweep_program_008": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "automatic_sweep_program",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_bronze_saver_account_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "bronze_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_bronze_saver_account_002": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "bronze_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_bronze_saver_account_003": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "bronze_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_bronze_saver_account_004": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "bronze_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_bronze_saver_account_005": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "bronze_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_bronze_saver_account_006": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "bronze_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_bronze_saver_account_007": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "bronze_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_bronze_saver_account_008": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "bronze_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_diamond_vault_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "diamond_vault",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_diamond_vault_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "diamond_vault",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_diamond_vault_003": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "diamond_vault",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_diamond_vault_004": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "diamond_vault",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_diamond_vault_005": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "diamond_vault",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_diamond_vault_006": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "diamond_vault",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_diamond_vault_007": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "diamond_vault",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_diamond_vault_008": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "diamond_vault",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_emerald_saver_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "emerald_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_emerald_saver_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "emerald_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_emerald_saver_003": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "emerald_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_emerald_saver_004": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "emerald_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_emerald_saver_005": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "emerald_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_emerald_saver_006": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "emerald_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_emerald_saver_007": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "emerald_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_emerald_saver_008": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "emerald_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_gold_plus_saver_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "gold_plus_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_gold_plus_saver_002": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "gold_plus_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_gold_plus_saver_003": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "gold_plus_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_gold_plus_saver_004": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "gold_plus_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_gold_plus_saver_005": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "gold_plus_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_gold_plus_saver_006": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "gold_plus_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_gold_plus_saver_007": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "gold_plus_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_gold_saver_account_001": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "gold_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_gold_saver_account_002": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "gold_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_gold_saver_account_003": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "gold_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_gold_saver_account_004": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "gold_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_gold_saver_account_005": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "gold_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_gold_saver_account_006": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "gold_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_gold_saver_account_007": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "gold_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_gold_saver_account_008": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "gold_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_gold_saver_account_009": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "gold_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_joint_business_holders_+_user_roles_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "joint_business_holders_user_roles",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_joint_business_holders_+_user_roles_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "joint_business_holders_user_roles",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_joint_business_holders_+_user_roles_003": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "joint_business_holders_user_roles",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_joint_business_holders_+_user_roles_004": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "joint_business_holders_user_roles",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_joint_business_holders_+_user_roles_005": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "joint_business_holders_user_roles",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_joint_business_holders_+_user_roles_006": {
+  "aspect": "security",
+  "audience": "customer",
+  "entity": "joint_business_holders_user_roles",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_joint_business_holders_+_user_roles_007": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "joint_business_holders_user_roles",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_joint_business_holders_+_user_roles_008": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "joint_business_holders_user_roles",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_joint_business_holders_+_user_roles_009": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "joint_business_holders_user_roles",
+  "entity_kind": "feature",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_platinum_reserve_account_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "platinum_reserve_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_platinum_reserve_account_002": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "platinum_reserve_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_platinum_reserve_account_003": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "platinum_reserve_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_platinum_reserve_account_004": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "platinum_reserve_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_platinum_reserve_account_005": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "platinum_reserve_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_platinum_reserve_account_006": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "platinum_reserve_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_platinum_reserve_account_007": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "platinum_reserve_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_platinum_reserve_account_008": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "platinum_reserve_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_platinum_reserve_account_009": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "platinum_reserve_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_platinum_reserve_account_010": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "platinum_reserve_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_silver_plus_saver_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "silver_plus_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_silver_plus_saver_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "silver_plus_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_silver_plus_saver_003": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "silver_plus_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_silver_plus_saver_004": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "silver_plus_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_silver_plus_saver_005": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "silver_plus_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_silver_plus_saver_006": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "silver_plus_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_silver_plus_saver_007": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "silver_plus_saver",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_silver_saver_account_001": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "silver_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_silver_saver_account_002": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "silver_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_silver_saver_account_003": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "silver_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_silver_saver_account_004": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "silver_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_silver_saver_account_005": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "silver_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_silver_saver_account_006": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "silver_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_silver_saver_account_007": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "silver_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_business_savings_accounts_silver_saver_account_008": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "silver_saver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_bronze_001": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "bnpl_bronze",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_bronze_002": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "bnpl_bronze",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_bronze_003": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "bnpl_bronze",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_bronze_004": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "bnpl_bronze",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_bronze_005": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "bnpl_bronze",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_bronze_006": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "bnpl_bronze",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_bronze_007": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "bnpl_bronze",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_bronze_008": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "bnpl_bronze",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_diamond_001": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "bnpl_diamond",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_diamond_002": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "bnpl_diamond",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_diamond_003": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "bnpl_diamond",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_diamond_004": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "bnpl_diamond",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_diamond_005": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "bnpl_diamond",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_diamond_006": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "bnpl_diamond",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_diamond_007": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "bnpl_diamond",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_diamond_008": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "bnpl_diamond",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_gold_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "bnpl_gold",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_gold_002": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "bnpl_gold",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_gold_003": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "bnpl_gold",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_gold_004": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "bnpl_gold",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_gold_005": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "bnpl_gold",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_gold_006": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "bnpl_gold",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_gold_007": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "bnpl_gold",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_gold_008": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "bnpl_gold",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_management_dashboard_001": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "bnpl_management_dashboard",
+  "entity_kind": "feature",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_management_dashboard_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "bnpl_management_dashboard",
+  "entity_kind": "feature",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_management_dashboard_003": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "bnpl_management_dashboard",
+  "entity_kind": "feature",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_management_dashboard_004": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "bnpl_management_dashboard",
+  "entity_kind": "feature",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_management_dashboard_005": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "bnpl_management_dashboard",
+  "entity_kind": "feature",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_management_dashboard_006": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "bnpl_management_dashboard",
+  "entity_kind": "feature",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_management_dashboard_007": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "bnpl_management_dashboard",
+  "entity_kind": "feature",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_management_dashboard_008": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "bnpl_management_dashboard",
+  "entity_kind": "feature",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_platinum_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "bnpl_platinum",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_platinum_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "bnpl_platinum",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_platinum_003": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "bnpl_platinum",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_platinum_004": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "bnpl_platinum",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_platinum_005": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "bnpl_platinum",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_platinum_006": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "bnpl_platinum",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_platinum_007": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "bnpl_platinum",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_platinum_008": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "bnpl_platinum",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_silver_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "bnpl_silver",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_silver_002": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "bnpl_silver",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_silver_003": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "bnpl_silver",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_silver_004": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "bnpl_silver",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_silver_005": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "bnpl_silver",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_silver_006": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "bnpl_silver",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_silver_007": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "bnpl_silver",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_buy_now_pay_later_bnpl_silver_008": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "bnpl_silver",
+  "entity_kind": "product",
+  "group": "bnpl",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_blue_account_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_blue_account_002": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_blue_account_003": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_blue_account_004": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_blue_account_005": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_blue_account_006": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_blue_account_007": {
+  "aspect": "security",
+  "audience": "customer",
+  "entity": "blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_blue_account_008": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_blue_account_009": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_blue_account_010": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_blue_account_011": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_blue_account_012": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_bluest_account_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "bluest_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_bluest_account_002": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "bluest_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_bluest_account_003": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "bluest_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_bluest_account_004": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "bluest_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_bluest_account_005": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "bluest_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_bluest_account_006": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "bluest_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_bluest_account_007": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "bluest_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_bluest_account_008": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "bluest_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_bluest_account_009": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "bluest_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_bluest_account_010": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "bluest_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_checking_accounts_(general)_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "checking_basics",
+  "entity_kind": "process",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": "checking_basics",
+  "scope": [
+   "checking"
+  ]
+ },
+ "doc_checking_accounts_checking_accounts_(general)_002": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "checking_basics",
+  "entity_kind": "process",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": "checking_basics",
+  "scope": []
+ },
+ "doc_checking_accounts_checking_accounts_(general)_003": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "checking_basics",
+  "entity_kind": "process",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": "checking_basics",
+  "scope": []
+ },
+ "doc_checking_accounts_checking_accounts_(general)_004": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "checking_basics",
+  "entity_kind": "process",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": "checking_basics",
+  "scope": []
+ },
+ "doc_checking_accounts_checking_accounts_(general)_005": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "direct_deposit",
+  "entity_kind": "process",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": "direct_deposit",
+  "scope": []
+ },
+ "doc_checking_accounts_checking_accounts_(general)_006": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "checking_basics",
+  "entity_kind": "process",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": "checking_basics",
+  "scope": []
+ },
+ "doc_checking_accounts_checking_accounts_(general)_007": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "direct_deposit",
+  "entity_kind": "process",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": "direct_deposit",
+  "scope": []
+ },
+ "doc_checking_accounts_checking_accounts_(general)_008": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "direct_deposit",
+  "entity_kind": "process",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": "direct_deposit",
+  "scope": []
+ },
+ "doc_checking_accounts_checking_accounts_(general)_009": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "direct_deposit",
+  "entity_kind": "process",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": "direct_deposit",
+  "scope": []
+ },
+ "doc_checking_accounts_dark_green_account_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "dark_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_dark_green_account_002": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "dark_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_dark_green_account_003": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "dark_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_dark_green_account_004": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "dark_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_dark_green_account_005": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "dark_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_dark_green_account_006": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "dark_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_dark_green_account_007": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "dark_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_dark_green_account_008": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "dark_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_dark_green_account_009": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "dark_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_dark_green_account_010": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "dark_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_evergreen_account_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "evergreen_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_evergreen_account_002": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "evergreen_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_evergreen_account_003": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "evergreen_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_evergreen_account_004": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "evergreen_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_evergreen_account_005": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "evergreen_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_evergreen_account_006": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "evergreen_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_evergreen_account_007": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "evergreen_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_evergreen_account_008": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "evergreen_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_gold_years_account_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "gold_years_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_gold_years_account_002": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "gold_years_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_gold_years_account_003": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "gold_years_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_gold_years_account_004": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "gold_years_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_gold_years_account_005": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "gold_years_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_gold_years_account_006": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "gold_years_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_gold_years_account_007": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "gold_years_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_gold_years_account_008": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "gold_years_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_gold_years_account_009": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "gold_years_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_gold_years_account_010": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "gold_years_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_account_(checking)_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "green_checking_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_account_(checking)_002": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "green_checking_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_account_(checking)_003": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "green_checking_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_account_(checking)_004": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "green_checking_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_account_(checking)_005": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "green_checking_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_account_(checking)_006": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "green_checking_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_account_(checking)_007": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "green_checking_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_account_(checking)_008": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "green_checking_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_account_(checking)_009": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "green_checking_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_account_(checking)_010": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "green_checking_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_account_(checking)_011": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "green_checking_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_account_(checking)_012": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "green_checking_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_fee-free_account_001": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "green_fee_free_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_fee-free_account_002": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "green_fee_free_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_fee-free_account_003": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "green_fee_free_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_fee-free_account_004": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "green_fee_free_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_fee-free_account_005": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "green_fee_free_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_fee-free_account_006": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "green_fee_free_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_green_fee-free_account_007": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "green_fee_free_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_blue_account_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "light_blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_blue_account_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "light_blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_blue_account_003": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "light_blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_blue_account_004": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "light_blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_blue_account_005": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "light_blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_blue_account_006": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "light_blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_blue_account_007": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "light_blue_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_green_account_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "light_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_green_account_002": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "light_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_green_account_003": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "light_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_green_account_004": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "light_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_green_account_005": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "light_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_green_account_006": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "light_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_green_account_007": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "light_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_green_account_008": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "light_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_green_account_009": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "light_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_green_account_010": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "light_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_green_account_011": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "light_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_green_account_012": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "light_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_light_green_account_013": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "light_green_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_purple_account_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "purple_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_purple_account_002": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "purple_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_purple_account_003": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "purple_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_purple_account_004": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "purple_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_purple_account_005": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "purple_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_purple_account_006": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "purple_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_purple_account_007": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "purple_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_purple_account_008": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "purple_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_purple_account_009": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "purple_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_purple_account_010": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "purple_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_purple_account_011": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "purple_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_checking_accounts_purple_account_012": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "purple_account",
+  "entity_kind": "product",
+  "group": "checking_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_bronze_rewards_card_001": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_bronze_rewards_card_002": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_bronze_rewards_card_003": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_bronze_rewards_card_004": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_bronze_rewards_card_005": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_bronze_rewards_card_006": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_bronze_rewards_card_007": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_bronze_rewards_card_008": {
+  "aspect": "promotion",
+  "audience": "customer",
+  "entity": "bronze_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_credit_card_account_logistics_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "credit_card_closure",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "credit_card_closure",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_card_account_logistics_002": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "credit_card_closure",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "credit_card_closure",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_card_account_logistics_003": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "credit_card_retention",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "credit_card_retention",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_card_account_logistics_004": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "credit_limit_increase",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "credit_limit_increase",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_card_account_logistics_005": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "credit_limit_increase",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "credit_limit_increase",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_card_account_logistics_006": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "credit_limit_increase",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "credit_limit_increase",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_card_account_logistics_007": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "credit_limit_increase",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "credit_limit_increase",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_card_account_logistics_008": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "card_downgrade",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "card_downgrade",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_card_account_logistics_009": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "credit_card_payoff",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "credit_card_payoff",
+  "scope": [
+   "credit_card",
+   "checking"
+  ]
+ },
+ "doc_credit_cards_credit_card_replacements_001": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "credit_card_replacement",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "credit_card_replacement",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_card_replacements_002": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "credit_card_replacement",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "credit_card_replacement",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_card_replacements_003": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "credit_card_replacement",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "credit_card_replacement",
+  "scope": []
+ },
+ "doc_credit_cards_credit_card_replacements_004": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "credit_card_replacement",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "credit_card_replacement",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_card_replacements_005": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "credit_card_replacement",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "credit_card_replacement",
+  "scope": [
+   "checking"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_001": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "referral_program",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "referral_program",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_002": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "referral_program",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "referral_program",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_003": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "cash_back_dispute",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "cash_back_dispute",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_004": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "cash_back_dispute",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "cash_back_dispute",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_005": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "rewards_program",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "rewards_program",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_006": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "rewards_program",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "rewards_program",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_007": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "rewards_program",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "rewards_program",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_008": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "rewards_program",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "rewards_program",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_009": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "referral_program",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "referral_program",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_010": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "purchase_declines",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "purchase_declines",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_011": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "backend_incident",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "backend_incident",
+  "scope": []
+ },
+ "doc_credit_cards_credit_cards_(general)_012": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "backend_incident",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "backend_incident",
+  "scope": []
+ },
+ "doc_credit_cards_credit_cards_(general)_013": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "card_number_lookup",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "card_number_lookup",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_014": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "credit_dispute",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "credit_dispute",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_015": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "provisional_credit",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "provisional_credit",
+  "scope": []
+ },
+ "doc_credit_cards_credit_cards_(general)_016": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "credit_dispute",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "credit_dispute",
+  "scope": [
+   "checking"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_017": {
+  "aspect": "procedure",
+  "audience": "staff",
+  "entity": "statement_credit",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "statement_credit",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_018": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "credit_dispute",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "credit_dispute",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_019": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "rewards_program",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "rewards_program",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_020": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "referral_program",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "referral_program",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_021": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "cash_back_dispute",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "cash_back_dispute",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_022": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "provisional_credit",
+  "entity_kind": "process",
+  "group": "debit_card",
+  "label_status": "inferred",
+  "process": "provisional_credit",
+  "scope": []
+ },
+ "doc_credit_cards_credit_cards_(general)_023": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "purchase_declines",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "purchase_declines",
+  "scope": []
+ },
+ "doc_credit_cards_credit_cards_(general)_024": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "rewards_program",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "rewards_program",
+  "scope": [
+   "credit_card"
+  ]
+ },
+ "doc_credit_cards_credit_cards_(general)_025": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "statement_credit",
+  "entity_kind": "process",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": "statement_credit",
+  "scope": []
+ },
+ "doc_credit_cards_crypto-cash_back_001": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "crypto_cash_back",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_crypto-cash_back_002": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "crypto_cash_back",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_crypto-cash_back_003": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "crypto_cash_back",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_crypto-cash_back_004": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "crypto_cash_back",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_crypto-cash_back_005": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "crypto_cash_back",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_crypto-cash_back_006": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "crypto_cash_back",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_crypto-cash_back_007": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "crypto_cash_back",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_crypto-cash_back_008": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "crypto_cash_back",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_crypto-cash_back_009": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "crypto_cash_back",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_diamond_elite_card_001": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "diamond_elite_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_diamond_elite_card_002": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "diamond_elite_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_diamond_elite_card_003": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "diamond_elite_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_diamond_elite_card_004": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "diamond_elite_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_diamond_elite_card_005": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "diamond_elite_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_diamond_elite_card_006": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "diamond_elite_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_diamond_elite_card_007": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "diamond_elite_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_diamond_elite_card_008": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "diamond_elite_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_diamond_elite_card_009": {
+  "aspect": "promotion",
+  "audience": "customer",
+  "entity": "diamond_elite_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_ecocard_001": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "ecocard",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_ecocard_002": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "ecocard",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_ecocard_003": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "ecocard",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_ecocard_004": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "ecocard",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_ecocard_005": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "ecocard",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_ecocard_006": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "ecocard",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_ecocard_007": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "ecocard",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_ecocard_008": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "ecocard",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_ecocard_009": {
+  "aspect": "promotion",
+  "audience": "customer",
+  "entity": "ecocard",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_ecocard_010": {
+  "aspect": "promotion",
+  "audience": "customer",
+  "entity": "ecocard",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_ecocard_011": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "ecocard",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_gold_rewards_card_001": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "gold_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_gold_rewards_card_002": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "gold_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_gold_rewards_card_003": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "gold_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_gold_rewards_card_004": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "gold_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_gold_rewards_card_005": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "gold_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_platinum_rewards_card_001": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_platinum_rewards_card_002": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_platinum_rewards_card_003": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_platinum_rewards_card_004": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_platinum_rewards_card_005": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_platinum_rewards_card_006": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_platinum_rewards_card_007": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_platinum_rewards_card_008": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_platinum_rewards_card_009": {
+  "aspect": "promotion",
+  "audience": "customer",
+  "entity": "platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_platinum_rewards_card_010": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "platinum_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_silver_rewards_card_001": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_silver_rewards_card_002": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_silver_rewards_card_003": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_silver_rewards_card_004": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_silver_rewards_card_005": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_silver_rewards_card_006": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_silver_rewards_card_007": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_silver_rewards_card_008": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_silver_rewards_card_009": {
+  "aspect": "promotion",
+  "audience": "customer",
+  "entity": "silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_silver_rewards_card_010": {
+  "aspect": "promotion",
+  "audience": "customer",
+  "entity": "silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_silver_rewards_card_011": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "silver_rewards_card",
+  "entity_kind": "product",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_virtual_card_management_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_virtual_card_management_002": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_virtual_card_management_003": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_virtual_card_management_004": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_virtual_card_management_005": {
+  "aspect": "security",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_virtual_card_management_006": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_virtual_card_management_007": {
+  "aspect": "security",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_credit_cards_virtual_card_management_008": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "virtual_card_management",
+  "entity_kind": "feature",
+  "group": "credit_card",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_customer_support_special_support_codes_001": {
+  "aspect": "other",
+  "audience": "staff",
+  "entity": "special_support_codes",
+  "entity_kind": "feature",
+  "group": "customer_profile",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_everyone_pay_001": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "everyone_pay",
+  "entity_kind": "product",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_everyone_pay_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "everyone_pay",
+  "entity_kind": "product",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_everyone_pay_003": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "everyone_pay",
+  "entity_kind": "product",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_everyone_pay_004": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "everyone_pay",
+  "entity_kind": "product",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_everyone_pay_005": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "everyone_pay",
+  "entity_kind": "product",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_everyone_pay_006": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "everyone_pay",
+  "entity_kind": "product",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_everyone_pay_007": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "everyone_pay",
+  "entity_kind": "product",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_everyone_pay_008": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "everyone_pay",
+  "entity_kind": "product",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_everyone_pay_009": {
+  "aspect": "security",
+  "audience": "customer",
+  "entity": "everyone_pay",
+  "entity_kind": "product",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_everyone_pay_010": {
+  "aspect": "security",
+  "audience": "customer",
+  "entity": "everyone_pay",
+  "entity_kind": "product",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_everyone_pay_011": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "everyone_pay",
+  "entity_kind": "product",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_everyone_pay_012": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "everyone_pay",
+  "entity_kind": "product",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_everyone_pay_013": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "everyone_pay",
+  "entity_kind": "product",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_everyone_pay_014": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "everyone_pay",
+  "entity_kind": "product",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_everyone_pay_015": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "everyone_pay",
+  "entity_kind": "product",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_qr_transfers_001": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "qr_transfers",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_qr_transfers_002": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "qr_transfers",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_qr_transfers_003": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "qr_transfers",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_qr_transfers_004": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "qr_transfers",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_qr_transfers_005": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "qr_transfers",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_qr_transfers_006": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "qr_transfers",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_qr_transfers_007": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "qr_transfers",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_scheduled_payments_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "scheduled_payments",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_scheduled_payments_002": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "scheduled_payments",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_scheduled_payments_003": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "scheduled_payments",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_scheduled_payments_004": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "scheduled_payments",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_scheduled_payments_005": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "scheduled_payments",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_scheduled_payments_006": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "scheduled_payments",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_scheduled_payments_007": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "scheduled_payments",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_scheduled_payments_008": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "scheduled_payments",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_sending_limits_001": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "sending_limits",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_sending_limits_002": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "sending_limits",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_sending_limits_003": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "sending_limits",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_sending_limits_004": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "sending_limits",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_sending_limits_005": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "sending_limits",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_sending_limits_006": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "sending_limits",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_sending_limits_007": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "sending_limits",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_split-the-bill_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "split_the_bill",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_split-the-bill_002": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "split_the_bill",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_split-the-bill_003": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "split_the_bill",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_split-the-bill_004": {
+  "aspect": "other",
+  "audience": "customer",
+  "entity": "split_the_bill",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_split-the-bill_005": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "split_the_bill",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_split-the-bill_006": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "split_the_bill",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_split-the-bill_007": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "split_the_bill",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_split-the-bill_008": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "split_the_bill",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_user_blocking_001": {
+  "aspect": "security",
+  "audience": "customer",
+  "entity": "user_blocking",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_user_blocking_002": {
+  "aspect": "security",
+  "audience": "customer",
+  "entity": "user_blocking",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_user_blocking_003": {
+  "aspect": "security",
+  "audience": "customer",
+  "entity": "user_blocking",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_user_blocking_004": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "user_blocking",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_user_blocking_005": {
+  "aspect": "security",
+  "audience": "customer",
+  "entity": "user_blocking",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_everyone_pay_user_blocking_006": {
+  "aspect": "security",
+  "audience": "customer",
+  "entity": "user_blocking",
+  "entity_kind": "feature",
+  "group": "payments",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_personal_subscriptions_rho_bank_plus_001": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "rho_bank_plus",
+  "entity_kind": "product",
+  "group": "subscriptions",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_personal_subscriptions_rho_bank_plus_002": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "rho_bank_plus",
+  "entity_kind": "product",
+  "group": "subscriptions",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_bronze_account_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "bronze_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_bronze_account_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "bronze_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_bronze_account_003": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "bronze_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_bronze_account_004": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "bronze_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_bronze_account_005": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "bronze_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_bronze_account_006": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "bronze_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_bronze_account_007": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "bronze_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_bronze_account_008": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "bronze_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_bronze_account_009": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "bronze_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_diamond_elite_account_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "diamond_elite_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_diamond_elite_account_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "diamond_elite_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_diamond_elite_account_003": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "diamond_elite_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_diamond_elite_account_004": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "diamond_elite_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_diamond_elite_account_005": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "diamond_elite_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_diamond_elite_account_006": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "diamond_elite_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_diamond_elite_account_007": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "diamond_elite_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_diamond_elite_account_008": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "diamond_elite_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_diamond_elite_account_009": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "diamond_elite_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_diamond_elite_account_010": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "diamond_elite_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_diamond_elite_account_011": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "diamond_elite_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_account_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "gold_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_account_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "gold_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_account_003": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "gold_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_account_004": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "gold_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_account_005": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "gold_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_account_006": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "gold_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_account_007": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "gold_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_account_008": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "gold_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_account_009": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "gold_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_account_010": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "gold_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_account_011": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "gold_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_account_012": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "gold_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_account_013": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "gold_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_account_014": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "gold_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_plus_account_001": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "gold_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_plus_account_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "gold_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_plus_account_003": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "gold_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_plus_account_004": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "gold_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_plus_account_005": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "gold_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_plus_account_006": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "gold_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_plus_account_007": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "gold_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_plus_account_008": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "gold_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_gold_plus_account_009": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "gold_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_green_account_(savings)_001": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "green_savings_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_green_account_(savings)_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "green_savings_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_green_account_(savings)_003": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "green_savings_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_green_account_(savings)_004": {
+  "aspect": "troubleshooting",
+  "audience": "customer",
+  "entity": "green_savings_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_green_account_(savings)_005": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "green_savings_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_green_account_(savings)_006": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "green_savings_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_green_account_(savings)_007": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "green_savings_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_green_account_(savings)_008": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "green_savings_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_green_account_(savings)_009": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "green_savings_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_account_001": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "platinum_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_account_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "platinum_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_account_003": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "platinum_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_account_004": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "platinum_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_account_005": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "platinum_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_account_006": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "platinum_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_account_007": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "platinum_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_account_008": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "platinum_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_account_009": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "platinum_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_account_010": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "platinum_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_plus_account_001": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "platinum_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_plus_account_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "platinum_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_plus_account_003": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "platinum_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_plus_account_004": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "platinum_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_plus_account_005": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "platinum_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_plus_account_006": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "platinum_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_plus_account_007": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "platinum_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_plus_account_008": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "platinum_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_platinum_plus_account_009": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "platinum_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_account_001": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "silver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_account_002": {
+  "aspect": "how_to",
+  "audience": "customer",
+  "entity": "silver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_account_003": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "silver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_account_004": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "silver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_account_005": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "silver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_account_006": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "silver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_account_007": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "silver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_account_008": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "silver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_account_009": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "silver_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_plus_account_001": {
+  "aspect": "eligibility",
+  "audience": "customer",
+  "entity": "silver_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_plus_account_002": {
+  "aspect": "overview",
+  "audience": "customer",
+  "entity": "silver_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_plus_account_003": {
+  "aspect": "fees",
+  "audience": "customer",
+  "entity": "silver_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_plus_account_004": {
+  "aspect": "rewards",
+  "audience": "customer",
+  "entity": "silver_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_plus_account_005": {
+  "aspect": "faq",
+  "audience": "customer",
+  "entity": "silver_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_plus_account_006": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "silver_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_plus_account_007": {
+  "aspect": "limits",
+  "audience": "customer",
+  "entity": "silver_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_plus_account_008": {
+  "aspect": "transfers",
+  "audience": "customer",
+  "entity": "silver_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ },
+ "doc_savings_accounts_silver_plus_account_009": {
+  "aspect": "rates",
+  "audience": "customer",
+  "entity": "silver_plus_account",
+  "entity_kind": "product",
+  "group": "savings_account",
+  "label_status": "inferred",
+  "process": null,
+  "scope": []
+ }
+}

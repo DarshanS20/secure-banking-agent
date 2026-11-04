@@ -6,6 +6,7 @@ from decimal import Decimal, InvalidOperation
 
 from langgraph.types import interrupt
 
+from app.agent.identity import verified_customer_from
 from app.agent.selection import SELECT_TOOLS
 from app.agent.tool_node import requested_calls
 from app.tools.gateway import ToolGatewayError
@@ -34,6 +35,15 @@ class PaymentApprovalNode:
         # The execution node rejects mixed selection batches in their entirety.
         if any(call["name"] == SELECT_TOOLS for call in calls):
             return {"payment_decisions": {}, "payment_arguments": {}}
+        context = runtime.context
+        verified = verified_customer_from(state["messages"])
+        verified_user_id = (
+            verified.user_id
+            if verified
+            else context.verified_customer[0]
+            if context.verified_customer
+            else None
+        )
         for call in calls:
             if call["name"] not in PAYMENT_TOOLS:
                 continue
@@ -42,7 +52,7 @@ class PaymentApprovalNode:
                 continue
             try:
                 args = self.gateway.prepare(
-                    runtime.context.auth_context, call["name"], call["args"]
+                    context.auth_context, call["name"], call["args"], verified_user_id
                 )
                 amount = Decimal(str(args["amount"]))
                 if (
@@ -53,10 +63,13 @@ class PaymentApprovalNode:
                     continue
                 # This flow requires the customer themselves to initiate/confirm.
                 # Staff authority must never substitute for customer consent.
-                if (
-                    "customer" not in runtime.context.auth_context.roles
-                    or not runtime.context.auth_context.banking_user_id
-                ):
+                # (Evaluation only: with ``staff_initiated_payments`` the verified customer
+                # confirms the payment the support agent started, and a supervisor reviews it.)
+                customer_known = bool(context.auth_context.banking_user_id or verified_user_id)
+                customer_initiates = (
+                    "customer" in context.auth_context.roles or context.staff_initiated_payments
+                )
+                if not (customer_known and customer_initiates):
                     continue
             except (ToolGatewayError, ValueError, KeyError, InvalidOperation):
                 continue

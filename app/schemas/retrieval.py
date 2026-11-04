@@ -3,6 +3,9 @@ from pydantic import BaseModel, ConfigDict, Field
 from app.schemas.security import AuthContext
 
 
+MAX_SEARCH_RESULTS = 20
+
+
 class KnowledgeReference(BaseModel):
     """Non-sensitive source metadata returned with a chat answer."""
 
@@ -10,6 +13,8 @@ class KnowledgeReference(BaseModel):
 
     document_id: str = Field(min_length=1)
     title: str = Field(min_length=1)
+    section_id: str | None = None
+    heading_path: tuple[str, ...] = ()
 
 
 class AuthorizedKnowledgeSearch(BaseModel):
@@ -18,7 +23,7 @@ class AuthorizedKnowledgeSearch(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
     query: str = Field(min_length=1, max_length=10_000)
-    top_k: int = Field(default=5, ge=1, le=5)
+    top_k: int = Field(default=MAX_SEARCH_RESULTS, ge=1, le=MAX_SEARCH_RESULTS)
     auth_context: AuthContext
 
 

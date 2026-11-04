@@ -56,7 +56,6 @@ __pycache__/
 # Benchmarks, audits, token helpers, and other local utilities stay local.
 /scripts/*
 !/scripts/run_local.sh
-!/scripts/run_ollama_docker.sh
 !/scripts/docker_preflight.py
 !/scripts/migrate_authorization.py
 !/scripts/provision_user.py

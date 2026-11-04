@@ -3,40 +3,43 @@
 from psycopg_pool import ConnectionPool
 
 from app.config import AppSettings
-from app.embeddings.factory import build_embeddings
-from app.retrieval.hybrid import HybridKnowledgeStore
-from app.retrieval.pgvector_store import PgVectorKnowledgeStore
+from app.retrieval.li.runtime import build_llamaindex_backend
+from app.retrieval.multiquery import MultiQueryBackend
+from app.retrieval.planner import OpenAIQueryPlanner
+from app.retrieval.rerank_openai import OpenAIListwiseReranker
 from app.retrieval.service import KnowledgeRetrievalService
 
 
 def build_knowledge_service(
-    pool: ConnectionPool, settings: AppSettings
+    pool: ConnectionPool, settings: AppSettings, *, search_observer=None
 ) -> KnowledgeRetrievalService:
-    store = PgVectorKnowledgeStore(
-        pool,
-        build_embeddings(
-            provider=settings.embedding_provider,
-            model_name=settings.embedding_model,
-            ollama_base_url=settings.ollama_base_url,
-            gemini_api_key=(
-                settings.gemini_api_key.get_secret_value()
-                if settings.gemini_api_key is not None
-                else None
-            ),
-            gemini_max_retries=settings.gemini_max_retries,
-            embedding_batch_size=settings.embedding_batch_size,
-            dimensions=settings.embedding_dimensions,
-        ),
-        table_name=settings.knowledge_table,
-    )
-    return KnowledgeRetrievalService(
-        HybridKnowledgeStore(
-            store,
-            candidate_pool_size=settings.hybrid_candidate_pool_size,
-            rrf_k=settings.hybrid_rrf_k,
-            dense_weight=settings.hybrid_dense_weight,
-            bm25_k1=settings.bm25_k1,
-            bm25_b=settings.bm25_b,
-            bm25_epsilon=settings.bm25_epsilon,
+    reranker = None
+    if settings.reranker_enabled:
+        if settings.openai_api_key is None:
+            raise ValueError("The OpenAI reranker requires OPENAI_API_KEY")
+        reranker = OpenAIListwiseReranker(
+            api_key=settings.openai_api_key.get_secret_value(),
+            base_url=settings.openai_base_url,
+            model_name=settings.reranker_openai_model,
+            max_candidates=settings.reranker_candidate_count,
         )
+    backend = build_llamaindex_backend(settings)
+    if settings.query_planner_enabled:
+        if settings.openai_api_key is None:
+            raise ValueError("The query planner requires OPENAI_API_KEY")
+        backend = MultiQueryBackend(
+            backend,
+            OpenAIQueryPlanner(
+                api_key=settings.openai_api_key.get_secret_value(),
+                base_url=settings.openai_base_url,
+                model_name=settings.query_planner_model,
+                max_queries=settings.query_planner_max_queries,
+            ),
+            rrf_k=settings.hybrid_rrf_k,
+        )
+    return KnowledgeRetrievalService(
+        backend,
+        reranker=reranker,
+        reranker_candidates=settings.reranker_candidate_count,
+        search_observer=search_observer,
     )

@@ -17,7 +17,7 @@ JWT sub
   -> ChatRequest + trusted AuthContext
        -> authorized catalog + LangGraph selection/model/tool loop
        -> LCEL authorized search tool
-       -> Nomic/pgvector dense retrieval: role filter before ranking
+       -> Qwen/pgvector dense retrieval: role filter before ranking
 ```
 
 ## Normalized SQL model
@@ -137,9 +137,9 @@ classification metadata.
 
 `pysbd` supplies the sentence boundaries. Consecutive sentences are greedily
 packed with no overlap until another sentence would exceed 1,000
-`nomic-ai/nomic-embed-text-v1.5` tokenizer tokens. The count includes
-`search_document:` and the source title. Only an individual oversized sentence
-falls back to non-overlapping tokenizer windows.
+`Qwen/Qwen3-Embedding-0.6B` tokenizer tokens. The count covers the exact source
+title and chunk content sent to the embedding adapter. Only an individual
+oversized sentence falls back to non-overlapping tokenizer windows.
 
 Each vector row is keyed by a deterministic internal ID such as
 `source-id::chunk::0000` and stores the original source document ID in an
@@ -192,6 +192,11 @@ python scripts/provision_user.py \
 python scripts/ingest_pgvector.py --recreate
 ```
 
+Ingestion validates `app/retrieval/document_metadata.json` as a complete
+sidecar for the vendored Tau corpus. Domain, segment, product, and topic labels
+are copied to every chunk without changing the source JSON files. Missing,
+duplicate, unknown, or invalid annotations stop ingestion before replacement.
+
 Migration is idempotent. Provisioning replaces the named user's role
 assignments with the supplied set. Ingestion is run initially and whenever the
 source documents, chunking profile, embedding profile, or authorization policy
@@ -199,15 +204,12 @@ changes; it does not run for each prompt or upload. Ingestion embeds all chunks
 before replacing the complete chunk table in one transaction, so changed chunk
 boundaries cannot leave stale rows.
 
-The selected local models are `qwen3-embedding:0.6b` at 1024 dimensions for
-embeddings and the tool-capable `qwen3.5:4b` for the agent. Qwen indexes raw
-documents and prefixes queries with its retrieval instruction. Both ingestion
-and retrieval use the same embedding adapter. The runtime uses dense cosine
-retrieval against `knowledge_documents_qwen3_06b`.
+The selected models are OpenAI `text-embedding-3-small` at 1024 dimensions for
+embeddings and a tool-capable OpenAI chat model for the agent. Both ingestion
+and retrieval use the same embedding adapter.
 
-Chunking still uses the Hugging Face Nomic tokenizer, preserving the existing
-chunk boundaries. This is tokenizer data only; Ollama remains the sole inference
-runtime. The tokenizer downloads once on first ingestion and is cached locally.
+Chunking uses the Hugging Face tokenizer for `Qwen/Qwen3-Embedding-0.6B`. The
+tokenizer downloads once on first ingestion and is cached locally.
 Changing the embedding model, dimensions, or query/document format requires a
 new index. Use a separate `KNOWLEDGE_TABLE` to preserve the previous index;
 `--recreate` rebuilds the configured table when its schema must change.

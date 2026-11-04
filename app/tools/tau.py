@@ -14,10 +14,13 @@ from app.schemas.security import ToolAccessScope
 from app.tools.gateway import (
     RegisteredTool,
     ToolAccessDenied,
+    ToolArgumentsInvalid,
     ToolExecutionContext,
     ToolExecutionGateway,
 )
-from app.tools.results import SearchKnowledgeArguments, ToolResult
+from app.tools.product_catalog import PRODUCT_TAGS, UnknownAccountClass, canonical_account_class
+from app.tools.results import ListAccountProductsArguments, SearchKnowledgeArguments, ToolResult
+from app.tools.names import SEARCH_KNOWLEDGE_TOOL
 from third_party.tau_banking import KnowledgeTools, TransactionalDB
 from third_party.tau_banking.core.tool import as_tool
 from third_party.tau_banking.utils import KNOWLEDGE_DB_PATH
@@ -87,7 +90,7 @@ def build_tau_tool_gateway(
             ),
             description=tau_tool.openai_schema["function"]["description"],
             args_schema=tau_tool.params,
-            normalize_arguments=ownership.for_schema(tau_tool.params),
+            normalize_arguments=ownership.for_schema(tau_tool.params, name),
         )
 
     if len(registrations) != TAU_EXPECTED_AGENT_TOOL_COUNT:
@@ -97,7 +100,10 @@ def build_tau_tool_gateway(
         )
 
     def search_authorized_knowledge(
-        query: str, top_k: int, *, execution_context: ToolExecutionContext
+        query: str,
+        top_k: int,
+        *,
+        execution_context: ToolExecutionContext,
     ) -> ToolResult:
         knowledge = authorized_retrieval_chain.invoke(
             AuthorizedKnowledgeSearch(
@@ -111,12 +117,35 @@ def build_tau_tool_gateway(
             sources=knowledge.sources,
         )
 
+    def list_account_products(
+        account_type: str | None = None, *, execution_context: ToolExecutionContext
+    ) -> ToolResult:
+        del execution_context  # the product line is public bank reference data
+        kinds = [account_type] if account_type else list(PRODUCT_TAGS)
+        lines = ["Exact product names (use as account_class for accounts or card_type for cards):"]
+        for kind in kinds:
+            lines.append(f"\n{kind}:")
+            lines.extend(f"- {name}  [document tag: {tag}]" for name, tag in PRODUCT_TAGS[kind].items())
+        return ToolResult(content="\n".join(lines))
+
+    registrations["list_account_products"] = RegisteredTool(
+        handler=list_account_products,
+        description=(
+            "List every account and credit card product the bank offers, per family (checking, savings, "
+            "business_checking, business_savings, credit_card, business_credit_card), with the exact "
+            "name to use as account_class or card_type. Call it before recommending an account or "
+            "card, or opening one, so every candidate is considered, and never invent a product name."
+        ),
+        args_schema=ListAccountProductsArguments,
+    )
+
     if include_knowledge_search:
-        registrations["search_authorized_knowledge"] = RegisteredTool(
+        registrations[SEARCH_KNOWLEDGE_TOOL] = RegisteredTool(
             handler=search_authorized_knowledge,
             description=(
                 "Search the bank's authorized policy and procedure knowledge. "
-                "Use this before answering banking policy or procedural questions."
+                "Use this before answering banking policy or procedural questions. "
+                "Search one product or procedure at a time."
             ),
             args_schema=SearchKnowledgeArguments,
         )
@@ -140,18 +169,53 @@ def _tau_handler(runtime: TauBankingRuntime, *, bound_method):
     return handler
 
 
+_OPEN_ACCOUNT_TOOL = "open_bank_account_4821"
+
+
+def _require_existing_account_class(arguments: dict[str, Any]) -> None:
+    """Refuse a made-up account class and say which classes exist for that account type."""
+    account_type, account_class = arguments.get("account_type"), arguments.get("account_class")
+    if not isinstance(account_type, str) or not isinstance(account_class, str):
+        return  # missing arguments are reported by the tool's own validation
+    try:
+        arguments["account_class"] = canonical_account_class(account_type, account_class)
+    except UnknownAccountClass as exc:
+        wrong_type = (
+            f"That name is a {exc.other_type} product, so check account_type. " if exc.other_type else ""
+        )
+        raise ToolArgumentsInvalid(
+            "unknown account_class",
+            hint=(
+                f"account_class {account_class!r} is not an existing {account_type} product. {wrong_type}"
+                f"Valid {account_type} products: {', '.join(exc.valid)}. Choose the one that fits "
+                "the customer's requirements; do not describe the account type or invent a name."
+            ),
+        ) from exc
+
+
+_USER_LOOKUP_TOOLS = frozenset(
+    {"get_user_information_by_id", "get_user_information_by_name", "get_user_information_by_email"}
+)
+# Tools that find or verify the customer cannot require a verified customer first.
+_UNGATED_TOOLS = _USER_LOOKUP_TOOLS | {"log_verification"}
+
+
 class _TauOwnershipNormalizer:
     def __init__(self, database: Any) -> None:
         self._database = database
 
-    def for_schema(self, args_schema):
+    def for_schema(self, args_schema, tool_name: str = ""):
         accepts_user_id = "user_id" in args_schema.model_fields
 
         def normalize(
             execution_context: ToolExecutionContext, arguments: Mapping[str, Any]
         ) -> Mapping[str, Any]:
             normalized = dict(arguments)
+            if tool_name == _OPEN_ACCOUNT_TOOL:
+                _require_existing_account_class(normalized)
             if execution_context.access_scope is not ToolAccessScope.OWN:
+                if tool_name not in _UNGATED_TOOLS:
+                    self._check_identifiers(execution_context, normalized, accepts_user_id)
                 return normalized
 
             trusted_user_id = execution_context.auth_context.banking_user_id
@@ -178,6 +242,60 @@ class _TauOwnershipNormalizer:
             return normalized
 
         return normalize
+
+    def _check_identifiers(
+        self, execution_context, normalized: dict[str, Any], accepts_user_id: bool
+    ) -> None:
+        """Account-specific calls need a verified customer and ids that really exist.
+
+        An account may belong to someone other than the verified customer (a parent acting
+        for a minor), so only existence is checked for account, card and transaction ids.
+
+        A session linked to one customer counts as verified. Otherwise the customer must
+        have been verified earlier in the conversation. Every problem is reported at once so
+        the model can correct the call in one go.
+        """
+        supplied = normalized.get("user_id") if accepts_user_id else None
+        resources = {
+            field: value
+            for field in _RESOURCE_ARGUMENTS
+            if isinstance(value := normalized.get(field), str)
+        }
+        if supplied is None and not resources:
+            return  # nothing here names a customer or an account
+        verified = (
+            execution_context.auth_context.banking_user_id
+            or execution_context.verified_user_id
+        )
+        if verified is None:
+            raise ToolArgumentsInvalid(
+                "customer not verified",
+                hint=(
+                    "Verify the customer first using the bank's verification procedure "
+                    "(look it up in the knowledge base), then use the user id and account "
+                    "ids from the lookup results. Never guess them."
+                ),
+            )
+        problems = []
+        if accepts_user_id:
+            if supplied is None:
+                normalized["user_id"] = verified
+            elif supplied != verified:
+                problems.append(
+                    f"user_id {supplied!r} is not the verified customer's id ({verified})"
+                )
+        for field, value in resources.items():
+            if self._owner_for(field, value) is None:
+                problems.append(f"{field} {value!r} is not an existing id")
+        if problems:
+            raise ToolArgumentsInvalid(
+                "invalid identifiers",
+                hint=(
+                    "; ".join(problems)
+                    + ". Use ids taken from the verified customer's records; do not use "
+                    "names, placeholders or guesses."
+                ),
+            )
 
     def _owner_for(self, field_name: str, identifier: str) -> str | None:
         if field_name == "credit_card_account_id":

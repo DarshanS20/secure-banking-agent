@@ -1,5 +1,6 @@
 """Internal control schema and trace records for model-driven tool activation."""
 
+from collections.abc import Sequence
 from typing import Any
 
 from pydantic import BaseModel, ConfigDict, Field
@@ -26,10 +27,14 @@ class ToolSelectionEvent(BaseModel):
     output_tokens: int
 
 
-def selection_schema(task_limit: int) -> dict[str, Any]:
+def selection_schema(task_limit: int, catalog_names: Sequence[str] | None = None) -> dict[str, Any]:
     parameters = ToolSelectionArguments.model_json_schema()
     parameters.pop("title", None)
     parameters["properties"]["tool_names"].update(maxItems=task_limit, uniqueItems=True)
+    if catalog_names:  # closed list: the model is shown only names that really exist
+        parameters["properties"]["tool_names"]["items"] = {
+            "type": "string", "enum": sorted(set(catalog_names)),
+        }
     return {
         "type": "function",
         "function": {

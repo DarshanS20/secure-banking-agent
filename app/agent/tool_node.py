@@ -9,15 +9,40 @@ from langchain_core.messages import AIMessage, ToolMessage
 from langgraph.runtime import Runtime
 from pydantic import ValidationError
 
+from app.agent.identity import VERIFICATION_TOOL, verified_customer_from
 from app.agent.selection import SELECT_TOOLS, ToolSelectionArguments, ToolSelectionEvent
 from app.agent.state import AgentGraphState, AgentInvocationContext
 from app.latency import latency_span
 from app.schemas.chat import ChatStatus
 from app.schemas.retrieval import KnowledgeReference
-from app.tools.gateway import ToolExecutionGateway, ToolGatewayError
+from app.tools.gateway import ToolArgumentsInvalid, ToolExecutionGateway, ToolGatewayError
 from app.tools.results import ToolResult
+from app.retrieval.budget import SearchBudget, current_search_budget
+from app.tools.names import SEARCH_KNOWLEDGE_TOOL
 
 logger = logging.getLogger(__name__)
+
+
+def argument_feedback(tool_name: str, error: ToolArgumentsInvalid) -> str:
+    """Tell the model which arguments were rejected so it can correct the call.
+
+    Only field paths and the schema's own messages are returned (never the values the
+    model sent), so this cannot leak customer data. Authorization failures keep the
+    generic message.
+    """
+    if error.hint:
+        return f"Invalid arguments for {tool_name}: {error.hint}"
+    cause = error.__cause__
+    problems = []
+    if isinstance(cause, ValidationError):
+        for item in cause.errors(include_input=False, include_url=False, include_context=False)[:6]:
+            field = ".".join(str(part) for part in item["loc"]) or "arguments"
+            problems.append(f"{field}: {item['msg']}")
+    detail = "; ".join(problems) if problems else "the arguments do not match the tool schema"
+    return (
+        f"Invalid arguments for {tool_name}: {detail}. "
+        "Correct the call and try again using only the documented fields."
+    )
 
 
 class SelectionError(ValueError):
@@ -67,9 +92,21 @@ class ExecuteToolsNode:
         assert isinstance(model_response, AIMessage)
         tool_messages: list[ToolMessage] = []
         citations: list[KnowledgeReference] = []
+        retrieval_budget = SearchBudget(max(
+            0, runtime.context.retrieval_search_budget - state.get("retrieval_searches", 0)
+        ))
         error_count = 0
         active_names = state["active_tool_names"]
+        verified = verified_customer_from(state["messages"])
+        verified_user_id = (
+            verified.user_id
+            if verified
+            else runtime.context.verified_customer[0]
+            if runtime.context.verified_customer
+            else None
+        )
         selection_history = []
+        earlier_searches = _earlier_search_queries(state["messages"], model_response)
         calls = requested_calls(model_response)
         mixed_selection = len(calls) != 1 and any(
             call["name"] == SELECT_TOOLS for call in calls
@@ -103,6 +140,9 @@ class ExecuteToolsNode:
                             raise SelectionError(
                                 "This task tool is not active. Call select_tools alone "
                                 "with needed names from the authorized catalog first."
+                                if runtime.context.tool_exposure == "select"
+                                else "This tool is not available. Call only tools listed "
+                                "in the function schemas of this request."
                             )
                         from app.agent.approval import PAYMENT_TOOLS
 
@@ -114,13 +154,26 @@ class ExecuteToolsNode:
                             )
                         if call["name"] in PAYMENT_TOOLS:
                             prepared = self._gateway.prepare(
-                                runtime.context.auth_context, call["name"], call["args"]
+                                runtime.context.auth_context, call["name"], call["args"],
+                                verified_user_id,
                             )
                             if prepared != state["payment_arguments"].get(call["id"]):
                                 raise SelectionError(
                                     "Payment details changed. Request confirmation again."
                                 )
-                        result = self._run_one(call, runtime.context)
+                        if call["name"] == SEARCH_KNOWLEDGE_TOOL:
+                            query_key = _query_key(call["args"].get("query"))
+                            if query_key in earlier_searches:
+                                raise SelectionError(
+                                    "This exact search was already run; its results are earlier in the "
+                                    "conversation. Use them, or search for something different."
+                                )
+                            earlier_searches.add(query_key)
+                        budget_token = current_search_budget.set(retrieval_budget)
+                        try:
+                            result = self._run_one(call, runtime.context, verified_user_id)
+                        finally:
+                            current_search_budget.reset(budget_token)
                         if call_span is not None:
                             call_span.set_attribute("tool.executed", True)
                             call_span.set_attribute(
@@ -130,11 +183,15 @@ class ExecuteToolsNode:
                         citations.extend(result.sources)
                         content = result.content
                         self._log_success(call["name"], result, runtime.context)
+                        if call["name"] == VERIFICATION_TOOL and not result.content.lstrip().lower().startswith("error"):
+                            verified_user_id = call["args"].get("user_id") or verified_user_id
                 except (ToolGatewayError, ValueError) as exc:
                     error_count += 1
                     content = (
                         str(exc)
                         if isinstance(exc, SelectionError)
+                        else argument_feedback(call["name"], exc)
+                        if isinstance(exc, ToolArgumentsInvalid)
                         else self._safe_error(call["name"], exc, runtime.context)
                     )
                     error = content
@@ -168,6 +225,7 @@ class ExecuteToolsNode:
         return {
             "messages": tool_messages,
             "sources": citations,
+            "retrieval_searches": retrieval_budget.used,
             "tool_calls": len(calls),
             "tool_errors": error_count,
             "active_tool_names": active_names,
@@ -204,18 +262,21 @@ class ExecuteToolsNode:
         return tuple(names)
 
     def _run_one(
-        self, call: dict[str, Any], context: AgentInvocationContext
+        self,
+        call: dict[str, Any],
+        context: AgentInvocationContext,
+        verified_user_id: str | None = None,
     ) -> ToolResult:
         arguments = dict(call["args"])
-        if call["name"] == "search_authorized_knowledge":
-            arguments["top_k"] = min(
-                int(arguments.get("top_k", context.top_k)),
-                context.top_k,
-            )
+        if call["name"] == SEARCH_KNOWLEDGE_TOOL:
+            # The server decides how many results a search returns; the model asked for 3-5,
+            # which cut off most of the relevant documents.
+            arguments["top_k"] = context.top_k
         result = self._gateway.execute(
             context.auth_context,
             call["name"],
             arguments,
+            verified_user_id,
         )
         return (
             result
@@ -283,3 +344,19 @@ def tool_limit_response(state: AgentGraphState) -> dict[str, Any]:
             if call["name"] == SELECT_TOOLS
         ],
     }
+
+
+def _query_key(query) -> str:
+    return " ".join(str(query or "").lower().split())
+
+
+def _earlier_search_queries(messages, current: AIMessage) -> set[str]:
+    """Normalized queries of knowledge searches made before the current model reply."""
+    keys: set[str] = set()
+    for message in messages:
+        if message is current or not isinstance(message, AIMessage):
+            continue
+        for call in message.tool_calls:
+            if call["name"] == SEARCH_KNOWLEDGE_TOOL:
+                keys.add(_query_key(call["args"].get("query")))
+    return keys

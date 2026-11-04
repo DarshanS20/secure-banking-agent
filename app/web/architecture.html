@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#08111f" />
+    <meta
+      name="description"
+      content="Explore function calls, parameter origins, and repeated work in AgenticRAG."
+    />
+    <title>FlowLens · AgenticRAG</title>
+    <link rel="stylesheet" href="/assets/architecture.css" />
+    <script src="/assets/architecture-data.js" defer></script>
+    <script src="/assets/architecture.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-glyph" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </span>
+          <div>
+            <strong>FlowLens</strong>
+            <span>AgenticRAG</span>
+          </div>
+        </div>
+        <div id="summary-strip" class="summary-strip" aria-label="Repository summary"></div>
+        <nav class="view-tabs" aria-label="Explorer view">
+          <button class="view-tab active" type="button" data-view="flow">Function flow</button>
+          <button class="view-tab" type="button" data-view="signals">
+            Reuse signals <span id="signal-count" class="tab-count">0</span>
+          </button>
+        </nav>
+      </header>
+
+      <section class="workspace">
+        <aside class="filters" aria-label="Map filters">
+          <div class="panel-heading">
+            <span class="panel-kicker">Explore</span>
+            <h1>Follow the values</h1>
+          </div>
+
+          <label class="search-control" for="function-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"></circle><path d="m16 16 4 4"></path></svg>
+            <input id="function-search" type="search" placeholder="Function or file…" autocomplete="off" />
+            <kbd>⌘ K</kbd>
+          </label>
+
+          <div class="filter-block">
+            <div class="filter-label"><span>Area</span><button id="clear-module" type="button">All</button></div>
+            <div id="area-filters" class="area-filters"></div>
+          </div>
+
+          <div class="filter-block">
+            <div class="filter-label"><span>Cost markers</span></div>
+            <label class="check-row"><input type="checkbox" value="database" data-cost /><span class="cost-dot database"></span>Database</label>
+            <label class="check-row"><input type="checkbox" value="model" data-cost /><span class="cost-dot model"></span>Model / embedding</label>
+            <label class="check-row"><input type="checkbox" value="network" data-cost /><span class="cost-dot network"></span>Network</label>
+            <label class="check-row"><input type="checkbox" value="filesystem" data-cost /><span class="cost-dot filesystem"></span>Filesystem</label>
+          </div>
+
+          <div class="map-key">
+            <p><span class="line-sample"></span>Internal function call</p>
+            <p><span class="line-sample selected"></span>Selected value path</p>
+          </div>
+        </aside>
+
+        <section class="stage" aria-label="Function dependency map">
+          <div class="stage-toolbar">
+            <div>
+              <p id="stage-eyebrow">Repository overview</p>
+              <h2 id="stage-title">How functions pass work to each other</h2>
+            </div>
+            <div class="stage-actions">
+              <span id="visible-count" class="visible-count"></span>
+              <button id="fit-map" class="icon-button" type="button" title="Fit map" aria-label="Fit map">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"></path></svg>
+              </button>
+              <button id="zoom-out" class="icon-button" type="button" title="Zoom out" aria-label="Zoom out">−</button>
+              <button id="zoom-in" class="icon-button" type="button" title="Zoom in" aria-label="Zoom in">+</button>
+            </div>
+          </div>
+          <div id="graph-wrap" class="graph-wrap">
+            <svg id="graph" role="img" aria-label="Interactive function call graph">
+              <defs>
+                <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+                  <path d="M 0 0 L 10 5 L 0 10 z"></path>
+                </marker>
+                <marker id="arrow-selected" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+                  <path d="M 0 0 L 10 5 L 0 10 z"></path>
+                </marker>
+              </defs>
+              <g id="viewport"><g id="edge-layer"></g><g id="node-layer"></g></g>
+            </svg>
+            <div id="empty-map" class="empty-map" hidden>
+              <strong>No functions match</strong>
+              <span>Clear a filter or try a different search.</span>
+            </div>
+          </div>
+          <div id="signals-view" class="signals-view" hidden></div>
+        </section>
+
+        <aside id="detail-panel" class="details" aria-live="polite">
+          <div id="detail-empty" class="detail-empty">
+            <span class="detail-orbit" aria-hidden="true"><i></i><i></i><i></i></span>
+            <h2>Select a function</h2>
+            <p>Its parameters will show the callers, expressions, and source of every value we can trace.</p>
+          </div>
+          <div id="detail-content" hidden></div>
+        </aside>
+      </section>
+    </main>
+  </body>
+</html>

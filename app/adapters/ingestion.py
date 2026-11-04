@@ -1,11 +1,19 @@
 import re
+from hashlib import sha256
 from collections.abc import Collection
 
 from langchain_core.documents import Document
 
-from app.retrieval.chunking import SentenceChunker
 from app.schemas.authorization import AuthorizationPolicySnapshot
-from app.schemas.knowledge import KnowledgeAudience, KnowledgeDocument
+from app.schemas.knowledge import (
+    KnowledgeAudience,
+    KnowledgeDocument,
+    KnowledgeDocumentRole,
+    KnowledgeEntityType,
+    KnowledgeMetadata,
+    KnowledgeReviewStatus,
+    KnowledgeStatus,
+)
 from app.schemas.security import RoleCode
 
 _NUMBERED_TOOL_PATTERN = re.compile(
@@ -122,7 +130,9 @@ def infer_allowed_roles(
 
 
 def to_langchain_document(
-    document: KnowledgeDocument, policy: AuthorizationPolicySnapshot
+    document: KnowledgeDocument,
+    policy: AuthorizationPolicySnapshot,
+    semantic_metadata: KnowledgeMetadata | None = None,
 ) -> Document:
     if document.audience is None:
         audience, classification_reason = infer_knowledge_audience(
@@ -153,6 +163,7 @@ def to_langchain_document(
     metadata = {
         "document_id": document.id,
         "title": document.title,
+        "source_version": document.version,
         "knowledge_audience": audience.value,
         "related_tools": sorted(related_tools),
         "unmapped_tools": sorted(unmapped_tools),
@@ -160,44 +171,11 @@ def to_langchain_document(
         "classification_reason": classification_reason,
         "allowed_roles": sorted(allowed_roles),
     }
+    if semantic_metadata is not None:
+        metadata.update(semantic_metadata.model_dump(mode="json", exclude={"sections"}))
 
     return Document(
         id=document.id,
         page_content=f"{document.title}\n{document.content}",
         metadata=metadata,
     )
-
-
-def to_langchain_chunks(
-    document: KnowledgeDocument,
-    policy: AuthorizationPolicySnapshot,
-    chunker: SentenceChunker,
-) -> list[Document]:
-    """Classify a complete source document before splitting it into chunks."""
-    classified_document = to_langchain_document(document, policy)
-    chunk_texts = chunker.chunk(document.content, title=document.title)
-    if not chunk_texts:
-        raise ValueError(f"Knowledge document {document.id} has no content")
-
-    chunks: list[Document] = []
-    for chunk_index, chunk_text in enumerate(chunk_texts):
-        chunk_id = f"{document.id}::chunk::{chunk_index:04d}"
-        metadata = {
-            **classified_document.metadata,
-            "source_document_id": document.id,
-            "chunk_id": chunk_id,
-            "chunk_index": chunk_index,
-            "chunk_count": len(chunk_texts),
-            "token_count": chunker.embedding_token_count(
-                chunk_text,
-                title=document.title,
-            ),
-        }
-        chunks.append(
-            Document(
-                id=chunk_id,
-                page_content=f"{document.title}\n{chunk_text}",
-                metadata=metadata,
-            )
-        )
-    return chunks

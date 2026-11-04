@@ -17,9 +17,10 @@ def _merge_sources(
     merged: list[KnowledgeReference] = []
     seen: set[str] = set()
     for source in [*current, *new]:
-        if source.document_id not in seen:
+        identity = source.section_id or source.document_id
+        if identity not in seen:
             merged.append(source)
-            seen.add(source.document_id)
+            seen.add(identity)
     return merged
 
 
@@ -28,6 +29,7 @@ class AgentGraphState(TypedDict):
 
     messages: Annotated[list[BaseMessage], add_messages]
     sources: Annotated[list[KnowledgeReference], _merge_sources]
+    retrieval_searches: Annotated[int, operator.add]
     status: ChatStatus
     model_calls: Annotated[int, operator.add]
     tool_calls: Annotated[int, operator.add]
@@ -40,6 +42,9 @@ class AgentGraphState(TypedDict):
     payment_decisions: dict[str, bool]
     payment_arguments: dict[str, dict]
     last_model_latency_seconds: float
+    model_route: dict | None
+    routing_history: Annotated[list[dict], operator.add]
+    model_retry: bool
 
 
 @dataclass(frozen=True)
@@ -51,7 +56,13 @@ class AgentInvocationContext:
     request_id: str
     tool_catalog: tuple[tuple[str, str], ...]
     task_tool_limit: int
+    retrieval_search_budget: int = 12
     payment_fingerprint: str | None = None
+    tool_exposure: str = "select"  # select | all | retrieve
+    tool_retrieval_limit: int = 12
+    verified_customer: tuple[str, str] | None = None  # (user_id, name) verified earlier in this conversation
+    # Evaluation only: a support agent may start a payment that the customer then confirms in chat.
+    staff_initiated_payments: bool = False
 
 
 def create_graph_input(messages: list[BaseMessage]) -> AgentGraphState:
@@ -61,6 +72,7 @@ def create_graph_input(messages: list[BaseMessage]) -> AgentGraphState:
         "payment_decisions": {},
         "payment_arguments": {},
         "sources": [],
+        "retrieval_searches": 0,
         "status": ChatStatus.COMPLETED,
         "model_calls": 0,
         "tool_calls": 0,
@@ -71,4 +83,7 @@ def create_graph_input(messages: list[BaseMessage]) -> AgentGraphState:
         "selection_history": [],
         "model_latency_seconds": 0.0,
         "last_model_latency_seconds": 0.0,
+        "model_route": None,
+        "routing_history": [],
+        "model_retry": False,
     }

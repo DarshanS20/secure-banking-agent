@@ -127,4 +127,8 @@ def create_app(
     def web_client() -> FileResponse:
         return FileResponse(_WEB_DIRECTORY / "index.html")
 
+    @app.get("/architecture", include_in_schema=False)
+    def architecture_explorer() -> FileResponse:
+        return FileResponse(_WEB_DIRECTORY / "architecture.html")
+
     return app

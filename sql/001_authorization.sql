@@ -300,6 +300,7 @@ VALUES
         ('get_user_information_by_name', 'customer.profile.read.any'),
         ('initial_transfer_to_human_agent_0218', 'support.transfer'),
         ('initial_transfer_to_human_agent_1822', 'support.transfer'),
+        ('list_account_products', 'knowledge.read'),
         ('log_credit_card_closure_reason_4521', 'credit_card.close.any'),
         ('log_credit_card_closure_reason_4521', 'credit_card.close.own'),
         ('log_verification', 'customer.verify'),

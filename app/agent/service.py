@@ -12,6 +12,8 @@ from psycopg import Error as PsycopgError
 from psycopg_pool import PoolTimeout
 
 from app.agent.graph import build_agent_graph
+from app.agent.identity import VerifiedCustomerStore, verified_customer_from
+from app.agent.memory import ConversationMemory, with_final_reply
 from app.agent.guardrail import SCOPE_REJECTION_MESSAGE, ScopeGuard, guard_allows
 from app.agent.model_node import AgentModelUnavailable
 from app.agent.payment_response import build_payment_response
@@ -59,19 +61,36 @@ class AgentService:
         max_model_calls: int = 8,
         max_tool_calls: int = 12,
         max_bound_tools: int = 8,
+        retrieval_search_budget: int = 12,
         system_prompt: str | None = None,
         payment_review_threshold: str = "1000",
+        tool_exposure: str = "select",
+        tool_retrieval_limit: int = 12,
+        staff_initiated_payments: bool = False,
+        tool_index=None,
+        retrieve_first: bool = False,
+        compact_context: bool = False,
     ) -> None:
         if not 1 <= max_bound_tools <= MAX_VISIBLE_TOOLS:
             raise ValueError(
                 "max_bound_tools must be between 1 and 8, including select_tools"
             )
+        if tool_exposure not in ("select", "all", "retrieve"):
+            raise ValueError("tool_exposure must be select, all or retrieve")
+        if tool_exposure == "retrieve" and tool_index is None:
+            raise ValueError("tool_exposure=retrieve requires a tool_index")
         if gateway.registration(SELECT_TOOLS) is not None:
             raise ValueError("select_tools is reserved for internal tool activation")
         self._gateway = gateway
         self._scope_guard = scope_guard
         self._max_model_calls = max_model_calls
         self._max_bound_tools = max_bound_tools
+        self._retrieval_search_budget = retrieval_search_budget
+        self._tool_exposure = tool_exposure
+        self._tool_retrieval_limit = tool_retrieval_limit
+        self._verified_customers = VerifiedCustomerStore()
+        self._staff_initiated_payments = staff_initiated_payments
+        self._memory = ConversationMemory()
         graph_arguments = {
             "model": ensure_chat_model(model),
             "gateway": gateway,
@@ -90,9 +109,13 @@ class AgentService:
         }
         if system_prompt is not None:
             graph_arguments["system_prompt"] = system_prompt
-        self._graph = build_agent_graph(
-            **graph_arguments,
-        )
+        if tool_index is not None:
+            graph_arguments["tool_index"] = tool_index
+        if compact_context:
+            graph_arguments["compact_context"] = True
+        if retrieve_first:
+            graph_arguments["retrieve_first"] = True
+        self._graph = build_agent_graph(**graph_arguments)
 
         self.payment_runs = PaymentRuns(self._graph)
 
@@ -111,6 +134,11 @@ class AgentService:
         response: ChatResponse | None = None
         guard_run = None
         graph_result = {}
+        conversation_id = request.conversation_id or uuid4()
+        verified = self._verified_customers.get(conversation_id)
+        if verified is not None and auth_context.banking_user_id is None:
+            # Restore the earlier verification: unrestricted tools fall back to this customer.
+            auth_context = auth_context.model_copy(update={"banking_user_id": verified.user_id})
         try:
             with latency_span("agent.scope_guard") as guard_span:
                 guard_run = self._scope_guard.evaluate(request)
@@ -137,6 +165,7 @@ class AgentService:
                         output_tokens=guard_run.output_tokens,
                         latency_seconds=perf_counter() - started_at,
                     ),
+                    conversation_id=conversation_id,
                 )
                 return AgentRun(
                     response=response,
@@ -165,21 +194,45 @@ class AgentService:
                 request_id=request_id,
                 tool_catalog=catalog,
                 task_tool_limit=self._max_bound_tools - 1,
+                retrieval_search_budget=self._retrieval_search_budget,
+                tool_exposure=self._tool_exposure,
+                tool_retrieval_limit=self._tool_retrieval_limit,
+                verified_customer=(verified.user_id, verified.name) if verified else None,
+                staff_initiated_payments=self._staff_initiated_payments,
             )
-            recursion_limit = self._max_model_calls * 3 + 2
+            recursion_limit = self._recursion_limit()
             run_id = str(uuid4())
             graph_config = {
                 "recursion_limit": recursion_limit,
                 "configurable": {"thread_id": run_id},
             }
             graph_result = self._graph.invoke(
-                create_graph_input(_to_langchain_messages(request)),
+                create_graph_input(
+                    self._memory.restore(
+                        conversation_id,
+                        auth_context.principal_id,
+                        _to_langchain_messages(request),
+                    )
+                ),
                 context=context,
                 config=graph_config,
             )
+            newly_verified = verified_customer_from(graph_result.get("messages", []))
+            if newly_verified is not None:
+                self._verified_customers.set(conversation_id, newly_verified)
             payment_result = build_payment_response(graph_result, run_id)
             if payment_result is not None:
-                response = payment_result
+                if not payment_result.approval:  # a finished or rejected payment, not one awaiting a decision
+                    self._memory.save(
+                        conversation_id,
+                        auth_context.principal_id,
+                        with_final_reply(graph_result["messages"], payment_result.message),
+                    )
+                # Payment replies must keep the conversation id, or the next turn starts
+                # a new conversation and forgets who was verified.
+                response = payment_result.model_copy(
+                    update={"conversation_id": conversation_id}
+                )
                 self.payment_runs.save(
                     run_id, context, graph_config, response, graph_result
                 )
@@ -195,6 +248,11 @@ class AgentService:
             )
             if output_was_blocked:
                 status = ChatStatus.UNABLE
+            self._memory.save(
+                conversation_id,
+                auth_context.principal_id,
+                with_final_reply(graph_result["messages"], message),
+            )
             response = ChatResponse(
                 status=status,
                 message=message,
@@ -214,6 +272,7 @@ class AgentService:
                     ),
                     latency_seconds=perf_counter() - started_at,
                 ),
+                conversation_id=conversation_id,
             )
             graph_result["guard_decision"] = guard_run.decision.model_dump(mode="json")
             graph_result["guard_latency_seconds"] = guard_run.latency_seconds
@@ -244,6 +303,7 @@ class AgentService:
                     for event in graph_result.get("selection_history", [])
                 ],
                 "model_latency_seconds": graph_result.get("model_latency_seconds", 0),
+                "routing_history": graph_result.get("routing_history", []),
             }
             if trace is not None:
                 audit_event["model_latency_seconds"] = sum(
@@ -279,6 +339,9 @@ class AgentService:
                 )
             logger.info("agent_request %s", json.dumps(audit_event, sort_keys=True))
 
+    def _recursion_limit(self) -> int:
+        return self._max_model_calls * 3 + 2
+
 
 def _to_langchain_messages(request: ChatRequest) -> list:
     messages = []
@@ -293,15 +356,13 @@ def _to_langchain_messages(request: ChatRequest) -> list:
 def _last_assistant_text(messages) -> str:
     for message in reversed(messages):
         if isinstance(message, AIMessage) and not message.tool_calls:
-            # Gemini may return signed content blocks rather than a plain string.
-            # AIMessage.text extracts only user-visible text while the original
-            # message retains provider metadata needed for subsequent tool calls.
+            # AIMessage.text extracts only user-visible text from block-style content.
             content = str(message.text).strip()
             return content or "I could not produce a response."
     return "I could not produce a response."
 
 
-_INTERNAL_RESOURCE = re.compile(r"\b(?:dbc|cc)_[a-zA-Z0-9_]+\b")
+_INTERNAL_RESOURCE = re.compile(r"\b(?:chk|dbc|cc)_[a-zA-Z0-9_]+\b")
 _UNSAFE_OUTPUT_MESSAGE = (
     "I could not safely format the banking response. If you requested an account "
     "change, verify its status or contact a human banking specialist before retrying."

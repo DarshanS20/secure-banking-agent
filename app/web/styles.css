@@ -304,6 +304,8 @@ textarea:disabled {
 }
 
 .quiet-button {
+  display: inline-flex;
+  align-items: center;
   padding: 8px 10px;
   border: 1px solid var(--line);
   border-radius: 9px;
@@ -311,6 +313,14 @@ textarea:disabled {
   color: var(--muted);
   font-size: 12px;
   font-weight: 650;
+  text-decoration: none;
+}
+
+.login-note a {
+  display: inline-block;
+  margin-left: 4px;
+  color: var(--accent-strong);
+  font-weight: 700;
 }
 
 .quiet-button:hover,

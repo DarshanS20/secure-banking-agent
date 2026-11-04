@@ -162,13 +162,8 @@ def model_latency_attributes(
     }
     for key in (
         "total_ms",
-        "load_ms",
-        "prompt_ms",
-        "generation_ms",
         "prompt_tokens",
         "output_tokens",
-        "prompt_tokens_per_second",
-        "output_tokens_per_second",
     ):
         value = metadata.get(key)
         if isinstance(value, (int, float)):

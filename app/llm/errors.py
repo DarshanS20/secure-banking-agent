@@ -1,5 +1,12 @@
 """Stable model errors shared by every provider adapter."""
 
+from __future__ import annotations
+
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from app.llm.base import ModelResult
+
 
 class ModelBackendError(RuntimeError):
     pass
@@ -22,7 +29,9 @@ class ModelInvalidRequest(ModelBackendError):
 
 
 class ModelResponseInvalid(ModelBackendError):
-    pass
+    def __init__(self, message: str, *, response: ModelResult | None = None):
+        super().__init__(message)
+        self.response = response
 
 
 class ModelSafetyBlocked(ModelBackendError):

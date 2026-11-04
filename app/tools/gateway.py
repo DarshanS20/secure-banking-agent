@@ -28,7 +28,9 @@ class ToolAccessDenied(ToolGatewayError):
 
 
 class ToolArgumentsInvalid(ToolGatewayError):
-    pass
+    def __init__(self, message: str = "", hint: str | None = None) -> None:
+        super().__init__(message)
+        self.hint = hint  # safe, corrective text shown to the model
 
 
 @dataclass(frozen=True)
@@ -45,6 +47,7 @@ class ToolExecutionContext:
 
     auth_context: AuthContext
     access_scope: ToolAccessScope
+    verified_user_id: str | None = None  # customer verified earlier in this conversation
 
 
 class ToolExecutionGateway:
@@ -54,7 +57,11 @@ class ToolExecutionGateway:
         self._tools = dict(tools)
 
     def prepare(
-        self, auth_context: AuthContext, tool_name: str, arguments: Mapping[str, Any]
+        self,
+        auth_context: AuthContext,
+        tool_name: str,
+        arguments: Mapping[str, Any],
+        verified_user_id: str | None = None,
     ) -> dict[str, Any]:
         """Authorize and normalize a call without executing its handler."""
         with latency_span("tool.gateway_validation", tool_name=tool_name):
@@ -69,6 +76,7 @@ class ToolExecutionGateway:
             execution_context = ToolExecutionContext(
                 auth_context=auth_context,
                 access_scope=access_scope,
+                verified_user_id=verified_user_id,
             )
             if (
                 execution_context.access_scope is ToolAccessScope.OWN
@@ -117,13 +125,20 @@ class ToolExecutionGateway:
         return normalized_arguments
 
     def execute(
-        self, auth_context: AuthContext, tool_name: str, arguments: Mapping[str, Any]
+        self,
+        auth_context: AuthContext,
+        tool_name: str,
+        arguments: Mapping[str, Any],
+        verified_user_id: str | None = None,
     ) -> Any:
-        normalized_arguments = self.prepare(auth_context, tool_name, arguments)
+        normalized_arguments = self.prepare(
+            auth_context, tool_name, arguments, verified_user_id
+        )
         return self._tools[tool_name].handler(
             execution_context=ToolExecutionContext(
                 auth_context=auth_context,
                 access_scope=auth_context.scope_for_tool(tool_name),
+                verified_user_id=verified_user_id,
             ),
             **normalized_arguments,
         )

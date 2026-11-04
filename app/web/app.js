@@ -5,6 +5,7 @@ const state = {
   session: null,
   turns: [],
   busy: false,
+  conversationId: null,
 };
 
 const elements = {
@@ -126,6 +127,7 @@ async function establishSession(username, password) {
     body: JSON.stringify({ username, password }),
   });
   state.token = cleanToken(login.access_token || "");
+  state.conversationId = null;
   state.session = await apiRequest("/auth/session");
   elements.usernameInput.value = "";
   elements.passwordInput.value = "";
@@ -135,6 +137,7 @@ async function establishSession(username, password) {
 function establishGuestSession() {
   state.token = "";
   state.turns = [];
+  state.conversationId = null;
   state.session = { principal_id: "Guest", roles: ["guest"] };
   elements.usernameInput.value = "";
   elements.passwordInput.value = "";
@@ -144,11 +147,13 @@ function establishGuestSession() {
 function signOut() {
   state.token = "";
   state.turns = [];
+  state.conversationId = null;
   showLogin();
 }
 
 function resetConversation() {
   state.turns = [];
+  state.conversationId = null;
   setStatus("");
   renderConversation();
   window.setTimeout(() => elements.messageInput.focus(), 0);
@@ -239,6 +244,7 @@ function appendAssistantResponse(response) {
 }
 
 function handleChatResponse(response) {
+  if (response.conversation_id) state.conversationId = response.conversation_id;
   appendAssistantResponse(response);
   renderConversation();
   if (response.approval?.stage === "customer") showApproval(response, state.turns.at(-1));
@@ -265,7 +271,11 @@ async function sendUserMessage(content) {
   try {
     const response = await apiRequest("/chat", {
       method: "POST",
-      body: JSON.stringify({ messages: history, top_k: 5 }),
+      body: JSON.stringify({
+        messages: history,
+        top_k: 5,
+        ...(state.conversationId ? { conversation_id: state.conversationId } : {}),
+      }),
     });
     handleChatResponse(response);
   } catch (error) {

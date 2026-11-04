@@ -5,10 +5,14 @@ from fastapi import FastAPI
 from pgvector.psycopg import register_vector
 from psycopg_pool import ConnectionPool
 
+from app.agent.service import AgentService
 from app.agent.guardrail import ModelScopeGuard
 from app.agent.service import AgentService
+from app.agent.tool_index import ToolIndex
 from app.config import AppSettings
+from app.embeddings.factory import build_embeddings
 from app.llm import ChatModelConfig, create_chat_model
+from app.llm.routing import build_routing_models
 from app.repositories.authorization import (
     AuthorizationRepository,
     SqlAuthorizationRepository,
@@ -54,46 +58,46 @@ def create_lifespan(
                     tau_runtime,
                     retrieval_chain,
                 )
-                gemini_key = (
-                    settings.gemini_api_key.get_secret_value()
-                    if settings.gemini_api_key is not None
-                    else None
-                )
+                api_key = settings.openai_api_key.get_secret_value()
                 model = create_chat_model(
                     ChatModelConfig(
                         provider=settings.generation_provider,
                         model=settings.generation_model,
-                        api_key=gemini_key,
-                        base_url=settings.ollama_base_url,
+                        api_key=api_key,
+                        base_url=settings.openai_base_url,
                         temperature=0,
-                        context_window=settings.generation_context_window,
                         max_output_tokens=settings.generation_max_output_tokens,
-                        timeout_seconds=(
-                            settings.gemini_timeout_seconds
-                            if settings.generation_provider == "gemini"
-                            else 600
-                        ),
-                        max_retries=settings.gemini_max_retries,
                     )
                 )
+                if settings.model_routing_enabled:
+                    model = build_routing_models(settings)
                 guard_model = create_chat_model(
                     ChatModelConfig(
                         provider=settings.guardrail_provider,
                         model=settings.guardrail_model,
-                        api_key=gemini_key,
-                        base_url=settings.ollama_base_url,
+                        api_key=api_key,
+                        base_url=settings.openai_base_url,
                         temperature=0,
-                        context_window=settings.guardrail_context_window,
                         max_output_tokens=settings.guardrail_max_output_tokens,
-                        timeout_seconds=(
-                            settings.gemini_timeout_seconds
-                            if settings.guardrail_provider == "gemini"
-                            else settings.guardrail_timeout_seconds
-                        ),
-                        max_retries=settings.gemini_max_retries,
-                        reasoning=False,
+                        timeout_seconds=settings.guardrail_timeout_seconds,
                     )
                 )
+                exposure_options = {
+                    "tool_exposure": settings.agent_tool_exposure,
+                    "tool_retrieval_limit": settings.agent_tool_retrieval_limit,
+                    "compact_context": settings.agent_compact_context,
+                }
+                if settings.agent_tool_exposure == "retrieve":
+                    exposure_options["tool_index"] = ToolIndex(
+                        build_embeddings(
+                            provider=settings.embedding_provider,
+                            model_name=settings.embedding_model,
+                            dimensions=settings.embedding_dimensions,
+                            openai_api_key=api_key,
+                            openai_base_url=settings.openai_base_url,
+                            embedding_batch_size=settings.embedding_batch_size,
+                        )
+                    )
                 app.state.agent_service = AgentService(
                     model=model,
                     gateway=gateway,
@@ -101,12 +105,22 @@ def create_lifespan(
                     max_model_calls=settings.agent_max_model_calls,
                     max_tool_calls=settings.agent_max_tool_calls,
                     max_bound_tools=settings.agent_bound_tool_limit,
+                    retrieval_search_budget=settings.retrieval_search_budget,
                     payment_review_threshold=str(settings.payment_review_threshold_usd),
+                    retrieve_first=settings.agent_retrieve_first,
+                    **exposure_options,
                 )
             else:
                 app.state.agent_service = agent_service
             yield
         finally:
+            service = getattr(app.state, "agent_service", None)
+            if (
+                agent_service is None
+                and service is not None
+                and hasattr(service, "store")
+            ):
+                service.store.close()
             pool.close()
 
     return lifespan

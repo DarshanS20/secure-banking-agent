@@ -1,0 +1,5895 @@
+{
+  "doc_bank_accounts_bank_accounts_(general)_001": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "application",
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_002": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "application",
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_003": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "application",
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_004": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "application",
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_005": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_006": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_007": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_008": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_009": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_010": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations",
+      "transfers"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_011": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_012": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_013": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_014": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_015": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_016": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_017": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "application",
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_018": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations",
+      "transactions"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_019": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_020": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_021": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_022": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_023": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_024": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_025": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_026": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_027": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_028": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_029": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations",
+      "replacement"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_030": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "fraud",
+      "internal_operations",
+      "security"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_031": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "disputes",
+      "internal_operations",
+      "transactions"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_032": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_033": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "disputes",
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_034": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "disputes",
+      "internal_operations",
+      "transactions"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_035": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "disputes",
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_036": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "fraud",
+      "transactions"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_037": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_039": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations",
+      "security"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_040": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations",
+      "limits"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_041": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "fraud",
+      "internal_operations",
+      "security"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_042": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations",
+      "transfers"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_043": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "application",
+      "internal_operations"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_044": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations",
+      "rates"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_045": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "rates",
+      "rewards"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_046": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_047": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "internal_operations",
+      "referrals"
+    ]
+  },
+  "doc_bank_accounts_bank_accounts_(general)_048": {
+    "domain": "bank_accounts",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "product_overview",
+      "referrals"
+    ]
+  },
+  "doc_business_checking_accounts_beige_001": {
+    "domain": "checking_accounts",
+    "product": "beige",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_beige_002": {
+    "domain": "checking_accounts",
+    "product": "beige",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_beige_003": {
+    "domain": "checking_accounts",
+    "product": "beige",
+    "segment": "business",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_business_checking_accounts_beige_004": {
+    "domain": "checking_accounts",
+    "product": "beige",
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_checking_accounts_beige_005": {
+    "domain": "checking_accounts",
+    "product": "beige",
+    "segment": "business",
+    "topics": [
+      "security",
+      "transactions"
+    ]
+  },
+  "doc_business_checking_accounts_beige_006": {
+    "domain": "checking_accounts",
+    "product": "beige",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_beige_007": {
+    "domain": "checking_accounts",
+    "product": "beige",
+    "segment": "business",
+    "topics": [
+      "rates",
+      "transactions"
+    ]
+  },
+  "doc_business_checking_accounts_beige_008": {
+    "domain": "checking_accounts",
+    "product": "beige",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "rates"
+    ]
+  },
+  "doc_business_checking_accounts_beige_009": {
+    "domain": "checking_accounts",
+    "product": "beige",
+    "segment": "business",
+    "topics": [
+      "transactions",
+      "transfers"
+    ]
+  },
+  "doc_business_checking_accounts_beige_010": {
+    "domain": "checking_accounts",
+    "product": "beige",
+    "segment": "business",
+    "topics": [
+      "fees",
+      "transactions",
+      "troubleshooting"
+    ]
+  },
+  "doc_business_checking_accounts_beige_011": {
+    "domain": "checking_accounts",
+    "product": "beige",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_beige_012": {
+    "domain": "checking_accounts",
+    "product": "beige",
+    "segment": "business",
+    "topics": [
+      "referrals"
+    ]
+  },
+  "doc_business_checking_accounts_cobalt_blue_001": {
+    "domain": "checking_accounts",
+    "product": "cobalt_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_cobalt_blue_002": {
+    "domain": "checking_accounts",
+    "product": "cobalt_blue",
+    "segment": "business",
+    "topics": [
+      "fees",
+      "limits"
+    ]
+  },
+  "doc_business_checking_accounts_cobalt_blue_003": {
+    "domain": "checking_accounts",
+    "product": "cobalt_blue",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_business_checking_accounts_cobalt_blue_004": {
+    "domain": "checking_accounts",
+    "product": "cobalt_blue",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_checking_accounts_cobalt_blue_005": {
+    "domain": "checking_accounts",
+    "product": "cobalt_blue",
+    "segment": "business",
+    "topics": [
+      "transactions",
+      "transfers"
+    ]
+  },
+  "doc_business_checking_accounts_cobalt_blue_006": {
+    "domain": "checking_accounts",
+    "product": "cobalt_blue",
+    "segment": "business",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_business_checking_accounts_cobalt_blue_007": {
+    "domain": "checking_accounts",
+    "product": "cobalt_blue",
+    "segment": "business",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_business_checking_accounts_cobalt_blue_008": {
+    "domain": "checking_accounts",
+    "product": "cobalt_blue",
+    "segment": "business",
+    "topics": [
+      "rates",
+      "transactions"
+    ]
+  },
+  "doc_business_checking_accounts_cobalt_blue_009": {
+    "domain": "checking_accounts",
+    "product": "cobalt_blue",
+    "segment": "business",
+    "topics": [
+      "troubleshooting"
+    ]
+  },
+  "doc_business_checking_accounts_cobalt_blue_010": {
+    "domain": "checking_accounts",
+    "product": "cobalt_blue",
+    "segment": "business",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_business_checking_accounts_hunter_green_001": {
+    "domain": "checking_accounts",
+    "product": "hunter_green",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_hunter_green_002": {
+    "domain": "checking_accounts",
+    "product": "hunter_green",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_hunter_green_003": {
+    "domain": "checking_accounts",
+    "product": "hunter_green",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_checking_accounts_hunter_green_004": {
+    "domain": "checking_accounts",
+    "product": "hunter_green",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_hunter_green_005": {
+    "domain": "checking_accounts",
+    "product": "hunter_green",
+    "segment": "business",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_business_checking_accounts_hunter_green_006": {
+    "domain": "checking_accounts",
+    "product": "hunter_green",
+    "segment": "business",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_business_checking_accounts_hunter_green_007": {
+    "domain": "checking_accounts",
+    "product": "hunter_green",
+    "segment": "business",
+    "topics": [
+      "transactions",
+      "transfers"
+    ]
+  },
+  "doc_business_checking_accounts_hunter_green_008": {
+    "domain": "checking_accounts",
+    "product": "hunter_green",
+    "segment": "business",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_business_checking_accounts_hunter_green_009": {
+    "domain": "checking_accounts",
+    "product": "hunter_green",
+    "segment": "business",
+    "topics": [
+      "fees",
+      "troubleshooting"
+    ]
+  },
+  "doc_business_checking_accounts_hunter_green_010": {
+    "domain": "checking_accounts",
+    "product": "hunter_green",
+    "segment": "business",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_business_checking_accounts_lime_green_001": {
+    "domain": "checking_accounts",
+    "product": "lime_green",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_lime_green_002": {
+    "domain": "checking_accounts",
+    "product": "lime_green",
+    "segment": "business",
+    "topics": [
+      "eligibility",
+      "fees",
+      "transactions"
+    ]
+  },
+  "doc_business_checking_accounts_lime_green_003": {
+    "domain": "checking_accounts",
+    "product": "lime_green",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_lime_green_004": {
+    "domain": "checking_accounts",
+    "product": "lime_green",
+    "segment": "business",
+    "topics": [
+      "fees",
+      "transfers"
+    ]
+  },
+  "doc_business_checking_accounts_lime_green_005": {
+    "domain": "checking_accounts",
+    "product": "lime_green",
+    "segment": "business",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_business_checking_accounts_lime_green_006": {
+    "domain": "checking_accounts",
+    "product": "lime_green",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_business_checking_accounts_lime_green_007": {
+    "domain": "checking_accounts",
+    "product": "lime_green",
+    "segment": "business",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_business_checking_accounts_lime_green_008": {
+    "domain": "checking_accounts",
+    "product": "lime_green",
+    "segment": "business",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_business_checking_accounts_navy_blue_001": {
+    "domain": "checking_accounts",
+    "product": "navy_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_navy_blue_002": {
+    "domain": "checking_accounts",
+    "product": "navy_blue",
+    "segment": "business",
+    "topics": [
+      "fees",
+      "limits"
+    ]
+  },
+  "doc_business_checking_accounts_navy_blue_003": {
+    "domain": "checking_accounts",
+    "product": "navy_blue",
+    "segment": "business",
+    "topics": [
+      "fees",
+      "transfers"
+    ]
+  },
+  "doc_business_checking_accounts_navy_blue_004": {
+    "domain": "checking_accounts",
+    "product": "navy_blue",
+    "segment": "business",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_business_checking_accounts_navy_blue_005": {
+    "domain": "checking_accounts",
+    "product": "navy_blue",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_business_checking_accounts_navy_blue_006": {
+    "domain": "checking_accounts",
+    "product": "navy_blue",
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_checking_accounts_navy_blue_007": {
+    "domain": "checking_accounts",
+    "product": "navy_blue",
+    "segment": "business",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_business_checking_accounts_navy_blue_008": {
+    "domain": "checking_accounts",
+    "product": "navy_blue",
+    "segment": "business",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_business_checking_accounts_navy_blue_009": {
+    "domain": "checking_accounts",
+    "product": "navy_blue",
+    "segment": "business",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_business_checking_accounts_sky_blue_001": {
+    "domain": "checking_accounts",
+    "product": "sky_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_sky_blue_002": {
+    "domain": "checking_accounts",
+    "product": "sky_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_sky_blue_003": {
+    "domain": "checking_accounts",
+    "product": "sky_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_sky_blue_004": {
+    "domain": "checking_accounts",
+    "product": "sky_blue",
+    "segment": "business",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_business_checking_accounts_sky_blue_005": {
+    "domain": "checking_accounts",
+    "product": "sky_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_sky_blue_006": {
+    "domain": "checking_accounts",
+    "product": "sky_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_sky_blue_007": {
+    "domain": "checking_accounts",
+    "product": "sky_blue",
+    "segment": "business",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_business_checking_accounts_sky_blue_008": {
+    "domain": "checking_accounts",
+    "product": "sky_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_sky_blue_009": {
+    "domain": "checking_accounts",
+    "product": "sky_blue",
+    "segment": "business",
+    "topics": [
+      "eligibility",
+      "troubleshooting"
+    ]
+  },
+  "doc_business_checking_accounts_sky_blue_010": {
+    "domain": "checking_accounts",
+    "product": "sky_blue",
+    "segment": "business",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_business_checking_accounts_true_blue_001": {
+    "domain": "checking_accounts",
+    "product": "true_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_true_blue_002": {
+    "domain": "checking_accounts",
+    "product": "true_blue",
+    "segment": "business",
+    "topics": [
+      "eligibility",
+      "fees",
+      "transactions"
+    ]
+  },
+  "doc_business_checking_accounts_true_blue_003": {
+    "domain": "checking_accounts",
+    "product": "true_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_true_blue_004": {
+    "domain": "checking_accounts",
+    "product": "true_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_true_blue_005": {
+    "domain": "checking_accounts",
+    "product": "true_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_true_blue_006": {
+    "domain": "checking_accounts",
+    "product": "true_blue",
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_checking_accounts_true_blue_007": {
+    "domain": "checking_accounts",
+    "product": "true_blue",
+    "segment": "business",
+    "topics": [
+      "transactions",
+      "transfers"
+    ]
+  },
+  "doc_business_checking_accounts_true_blue_008": {
+    "domain": "checking_accounts",
+    "product": "true_blue",
+    "segment": "business",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_business_checking_accounts_true_blue_009": {
+    "domain": "checking_accounts",
+    "product": "true_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_true_blue_010": {
+    "domain": "checking_accounts",
+    "product": "true_blue",
+    "segment": "business",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_business_checking_accounts_true_blue_011": {
+    "domain": "checking_accounts",
+    "product": "true_blue",
+    "segment": "business",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_business_checking_accounts_world_blue_001": {
+    "domain": "checking_accounts",
+    "product": "world_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_world_blue_002": {
+    "domain": "checking_accounts",
+    "product": "world_blue",
+    "segment": "business",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_business_checking_accounts_world_blue_003": {
+    "domain": "checking_accounts",
+    "product": "world_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_world_blue_004": {
+    "domain": "checking_accounts",
+    "product": "world_blue",
+    "segment": "business",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_business_checking_accounts_world_blue_005": {
+    "domain": "checking_accounts",
+    "product": "world_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_checking_accounts_world_blue_006": {
+    "domain": "checking_accounts",
+    "product": "world_blue",
+    "segment": "business",
+    "topics": [
+      "security"
+    ]
+  },
+  "doc_business_checking_accounts_world_blue_007": {
+    "domain": "checking_accounts",
+    "product": "world_blue",
+    "segment": "business",
+    "topics": [
+      "rates",
+      "transactions"
+    ]
+  },
+  "doc_business_checking_accounts_world_blue_008": {
+    "domain": "checking_accounts",
+    "product": "world_blue",
+    "segment": "business",
+    "topics": [
+      "fees",
+      "troubleshooting"
+    ]
+  },
+  "doc_business_checking_accounts_world_blue_009": {
+    "domain": "checking_accounts",
+    "product": "world_blue",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_credit_cards_business_bronze_rewards_card_001": {
+    "domain": "credit_cards",
+    "product": "business_bronze_rewards_card",
+    "segment": "business",
+    "topics": [
+      "application",
+      "eligibility",
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_bronze_rewards_card_002": {
+    "domain": "credit_cards",
+    "product": "business_bronze_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_bronze_rewards_card_003": {
+    "domain": "credit_cards",
+    "product": "business_bronze_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_bronze_rewards_card_004": {
+    "domain": "credit_cards",
+    "product": "business_bronze_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_bronze_rewards_card_005": {
+    "domain": "credit_cards",
+    "product": "business_bronze_rewards_card",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_bronze_rewards_card_006": {
+    "domain": "credit_cards",
+    "product": "business_bronze_rewards_card",
+    "segment": "business",
+    "topics": [
+      "fees",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_bronze_rewards_card_007": {
+    "domain": "credit_cards",
+    "product": "business_bronze_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_business_credit_cards_business_bronze_rewards_card_008": {
+    "domain": "credit_cards",
+    "product": "business_bronze_rewards_card",
+    "segment": "business",
+    "topics": [
+      "product_overview",
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_business_credit_cards_business_bronze_rewards_card_009": {
+    "domain": "credit_cards",
+    "product": "business_bronze_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_bronze_rewards_card_010": {
+    "domain": "credit_cards",
+    "product": "business_bronze_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_bronze_rewards_card_011": {
+    "domain": "credit_cards",
+    "product": "business_bronze_rewards_card",
+    "segment": "business",
+    "topics": [
+      "referrals",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_gold_rewards_card_001": {
+    "domain": "credit_cards",
+    "product": "business_gold_rewards_card",
+    "segment": "business",
+    "topics": [
+      "application",
+      "eligibility",
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_gold_rewards_card_002": {
+    "domain": "credit_cards",
+    "product": "business_gold_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_gold_rewards_card_003": {
+    "domain": "credit_cards",
+    "product": "business_gold_rewards_card",
+    "segment": "business",
+    "topics": [
+      "eligibility",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_gold_rewards_card_004": {
+    "domain": "credit_cards",
+    "product": "business_gold_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_gold_rewards_card_005": {
+    "domain": "credit_cards",
+    "product": "business_gold_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_gold_rewards_card_006": {
+    "domain": "credit_cards",
+    "product": "business_gold_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_gold_rewards_card_007": {
+    "domain": "credit_cards",
+    "product": "business_gold_rewards_card",
+    "segment": "business",
+    "topics": [
+      "fees",
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_gold_rewards_card_008": {
+    "domain": "credit_cards",
+    "product": "business_gold_rewards_card",
+    "segment": "business",
+    "topics": [
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_gold_rewards_card_009": {
+    "domain": "credit_cards",
+    "product": "business_gold_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_gold_rewards_card_010": {
+    "domain": "credit_cards",
+    "product": "business_gold_rewards_card",
+    "segment": "business",
+    "topics": [
+      "referrals",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_platinum_rewards_card_001": {
+    "domain": "credit_cards",
+    "product": "business_platinum_rewards_card",
+    "segment": "business",
+    "topics": [
+      "application",
+      "eligibility",
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_platinum_rewards_card_002": {
+    "domain": "credit_cards",
+    "product": "business_platinum_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_platinum_rewards_card_003": {
+    "domain": "credit_cards",
+    "product": "business_platinum_rewards_card",
+    "segment": "business",
+    "topics": [
+      "eligibility",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_platinum_rewards_card_004": {
+    "domain": "credit_cards",
+    "product": "business_platinum_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_platinum_rewards_card_005": {
+    "domain": "credit_cards",
+    "product": "business_platinum_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_platinum_rewards_card_006": {
+    "domain": "credit_cards",
+    "product": "business_platinum_rewards_card",
+    "segment": "business",
+    "topics": [
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_platinum_rewards_card_007": {
+    "domain": "credit_cards",
+    "product": "business_platinum_rewards_card",
+    "segment": "business",
+    "topics": [
+      "eligibility",
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_business_credit_cards_business_platinum_rewards_card_008": {
+    "domain": "credit_cards",
+    "product": "business_platinum_rewards_card",
+    "segment": "business",
+    "topics": [
+      "fees",
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_platinum_rewards_card_009": {
+    "domain": "credit_cards",
+    "product": "business_platinum_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_platinum_rewards_card_010": {
+    "domain": "credit_cards",
+    "product": "business_platinum_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_platinum_rewards_card_011": {
+    "domain": "credit_cards",
+    "product": "business_platinum_rewards_card",
+    "segment": "business",
+    "topics": [
+      "fees",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_platinum_rewards_card_012": {
+    "domain": "credit_cards",
+    "product": "business_platinum_rewards_card",
+    "segment": "business",
+    "topics": [
+      "referrals",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_silver_rewards_card_001": {
+    "domain": "credit_cards",
+    "product": "business_silver_rewards_card",
+    "segment": "business",
+    "topics": [
+      "application",
+      "eligibility",
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_silver_rewards_card_002": {
+    "domain": "credit_cards",
+    "product": "business_silver_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_business_credit_cards_business_silver_rewards_card_003": {
+    "domain": "credit_cards",
+    "product": "business_silver_rewards_card",
+    "segment": "business",
+    "topics": [
+      "eligibility",
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_business_credit_cards_business_silver_rewards_card_004": {
+    "domain": "credit_cards",
+    "product": "business_silver_rewards_card",
+    "segment": "business",
+    "topics": [
+      "eligibility",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_silver_rewards_card_005": {
+    "domain": "credit_cards",
+    "product": "business_silver_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_silver_rewards_card_006": {
+    "domain": "credit_cards",
+    "product": "business_silver_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_silver_rewards_card_007": {
+    "domain": "credit_cards",
+    "product": "business_silver_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_silver_rewards_card_008": {
+    "domain": "credit_cards",
+    "product": "business_silver_rewards_card",
+    "segment": "business",
+    "topics": [
+      "product_overview",
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_business_credit_cards_business_silver_rewards_card_009": {
+    "domain": "credit_cards",
+    "product": "business_silver_rewards_card",
+    "segment": "business",
+    "topics": [
+      "fees",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_silver_rewards_card_010": {
+    "domain": "credit_cards",
+    "product": "business_silver_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_silver_rewards_card_011": {
+    "domain": "credit_cards",
+    "product": "business_silver_rewards_card",
+    "segment": "business",
+    "topics": [
+      "fees",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_silver_rewards_card_012": {
+    "domain": "credit_cards",
+    "product": "business_silver_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_business_silver_rewards_card_013": {
+    "domain": "credit_cards",
+    "product": "business_silver_rewards_card",
+    "segment": "business",
+    "topics": [
+      "referrals",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_green_rewards_card_001": {
+    "domain": "credit_cards",
+    "product": "green_rewards_card",
+    "segment": "business",
+    "topics": [
+      "application",
+      "eligibility",
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_green_rewards_card_002": {
+    "domain": "credit_cards",
+    "product": "green_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_green_rewards_card_003": {
+    "domain": "credit_cards",
+    "product": "green_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_green_rewards_card_004": {
+    "domain": "credit_cards",
+    "product": "green_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_business_credit_cards_green_rewards_card_005": {
+    "domain": "credit_cards",
+    "product": "green_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_business_credit_cards_green_rewards_card_006": {
+    "domain": "credit_cards",
+    "product": "green_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_green_rewards_card_007": {
+    "domain": "credit_cards",
+    "product": "green_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_green_rewards_card_008": {
+    "domain": "credit_cards",
+    "product": "green_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_green_rewards_card_009": {
+    "domain": "credit_cards",
+    "product": "green_rewards_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_green_rewards_card_010": {
+    "domain": "credit_cards",
+    "product": "green_rewards_card",
+    "segment": "business",
+    "topics": [
+      "referrals",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_silver_zoom_card_001": {
+    "domain": "credit_cards",
+    "product": "silver_zoom_card",
+    "segment": "business",
+    "topics": [
+      "application",
+      "eligibility",
+      "product_overview"
+    ]
+  },
+  "doc_business_credit_cards_silver_zoom_card_002": {
+    "domain": "credit_cards",
+    "product": "silver_zoom_card",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_credit_cards_silver_zoom_card_003": {
+    "domain": "credit_cards",
+    "product": "silver_zoom_card",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_credit_cards_silver_zoom_card_004": {
+    "domain": "credit_cards",
+    "product": "silver_zoom_card",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_credit_cards_silver_zoom_card_005": {
+    "domain": "credit_cards",
+    "product": "silver_zoom_card",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_credit_cards_silver_zoom_card_006": {
+    "domain": "credit_cards",
+    "product": "silver_zoom_card",
+    "segment": "business",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_business_credit_cards_silver_zoom_card_007": {
+    "domain": "credit_cards",
+    "product": "silver_zoom_card",
+    "segment": "business",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_business_credit_cards_silver_zoom_card_008": {
+    "domain": "credit_cards",
+    "product": "silver_zoom_card",
+    "segment": "business",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_business_credit_cards_silver_zoom_card_009": {
+    "domain": "credit_cards",
+    "product": "silver_zoom_card",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_credit_cards_silver_zoom_card_010": {
+    "domain": "credit_cards",
+    "product": "silver_zoom_card",
+    "segment": "business",
+    "topics": [
+      "rates",
+      "transactions"
+    ]
+  },
+  "doc_business_credit_cards_silver_zoom_card_011": {
+    "domain": "credit_cards",
+    "product": "silver_zoom_card",
+    "segment": "business",
+    "topics": [
+      "referrals",
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_silver_zoom_card_012": {
+    "domain": "credit_cards",
+    "product": "silver_zoom_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_silver_zoom_card_013": {
+    "domain": "credit_cards",
+    "product": "silver_zoom_card",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_credit_cards_virtual_card_management_001": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "application"
+    ]
+  },
+  "doc_business_credit_cards_virtual_card_management_002": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "troubleshooting"
+    ]
+  },
+  "doc_business_credit_cards_virtual_card_management_003": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_credit_cards_virtual_card_management_004": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_business_credit_cards_virtual_card_management_005": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_business_credit_cards_virtual_card_management_006": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_business_credit_cards_virtual_card_management_007": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "product_overview",
+      "security"
+    ]
+  },
+  "doc_business_credit_cards_virtual_card_management_008": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_credit_cards_virtual_card_management_009": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_business_credit_cards_virtual_card_management_010": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_automatic_sweep_program_001": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_automatic_sweep_program_002": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_automatic_sweep_program_003": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_automatic_sweep_program_004": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_automatic_sweep_program_005": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_automatic_sweep_program_006": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_automatic_sweep_program_007": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_automatic_sweep_program_008": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "eligibility",
+      "limits",
+      "transactions",
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_bronze_saver_account_001": {
+    "domain": "savings_accounts",
+    "product": "bronze_saver_account",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_bronze_saver_account_002": {
+    "domain": "savings_accounts",
+    "product": "bronze_saver_account",
+    "segment": "business",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_business_savings_accounts_bronze_saver_account_003": {
+    "domain": "savings_accounts",
+    "product": "bronze_saver_account",
+    "segment": "business",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_business_savings_accounts_bronze_saver_account_004": {
+    "domain": "savings_accounts",
+    "product": "bronze_saver_account",
+    "segment": "business",
+    "topics": [
+      "rates",
+      "transactions"
+    ]
+  },
+  "doc_business_savings_accounts_bronze_saver_account_005": {
+    "domain": "savings_accounts",
+    "product": "bronze_saver_account",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_business_savings_accounts_bronze_saver_account_006": {
+    "domain": "savings_accounts",
+    "product": "bronze_saver_account",
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_bronze_saver_account_007": {
+    "domain": "savings_accounts",
+    "product": "bronze_saver_account",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_bronze_saver_account_008": {
+    "domain": "savings_accounts",
+    "product": "bronze_saver_account",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_business_savings_accounts_diamond_vault_001": {
+    "domain": "savings_accounts",
+    "product": "diamond_vault",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_diamond_vault_002": {
+    "domain": "savings_accounts",
+    "product": "diamond_vault",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_diamond_vault_003": {
+    "domain": "savings_accounts",
+    "product": "diamond_vault",
+    "segment": "business",
+    "topics": [
+      "fees",
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_diamond_vault_004": {
+    "domain": "savings_accounts",
+    "product": "diamond_vault",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_diamond_vault_005": {
+    "domain": "savings_accounts",
+    "product": "diamond_vault",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_business_savings_accounts_diamond_vault_006": {
+    "domain": "savings_accounts",
+    "product": "diamond_vault",
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_diamond_vault_007": {
+    "domain": "savings_accounts",
+    "product": "diamond_vault",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_diamond_vault_008": {
+    "domain": "savings_accounts",
+    "product": "diamond_vault",
+    "segment": "business",
+    "topics": [
+      "rates",
+      "rewards"
+    ]
+  },
+  "doc_business_savings_accounts_emerald_saver_001": {
+    "domain": "savings_accounts",
+    "product": "emerald_saver",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_emerald_saver_002": {
+    "domain": "savings_accounts",
+    "product": "emerald_saver",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_emerald_saver_003": {
+    "domain": "savings_accounts",
+    "product": "emerald_saver",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_emerald_saver_004": {
+    "domain": "savings_accounts",
+    "product": "emerald_saver",
+    "segment": "business",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_business_savings_accounts_emerald_saver_005": {
+    "domain": "savings_accounts",
+    "product": "emerald_saver",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_business_savings_accounts_emerald_saver_006": {
+    "domain": "savings_accounts",
+    "product": "emerald_saver",
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_emerald_saver_007": {
+    "domain": "savings_accounts",
+    "product": "emerald_saver",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_emerald_saver_008": {
+    "domain": "savings_accounts",
+    "product": "emerald_saver",
+    "segment": "business",
+    "topics": [
+      "rates",
+      "rewards"
+    ]
+  },
+  "doc_business_savings_accounts_gold_plus_saver_001": {
+    "domain": "savings_accounts",
+    "product": "gold_plus_saver",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_gold_plus_saver_002": {
+    "domain": "savings_accounts",
+    "product": "gold_plus_saver",
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_gold_plus_saver_003": {
+    "domain": "savings_accounts",
+    "product": "gold_plus_saver",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_gold_plus_saver_004": {
+    "domain": "savings_accounts",
+    "product": "gold_plus_saver",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_business_savings_accounts_gold_plus_saver_005": {
+    "domain": "savings_accounts",
+    "product": "gold_plus_saver",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_business_savings_accounts_gold_plus_saver_006": {
+    "domain": "savings_accounts",
+    "product": "gold_plus_saver",
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_gold_plus_saver_007": {
+    "domain": "savings_accounts",
+    "product": "gold_plus_saver",
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_gold_saver_account_001": {
+    "domain": "savings_accounts",
+    "product": "gold_saver_account",
+    "segment": "business",
+    "topics": [
+      "product_overview",
+      "rates"
+    ]
+  },
+  "doc_business_savings_accounts_gold_saver_account_002": {
+    "domain": "savings_accounts",
+    "product": "gold_saver_account",
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_gold_saver_account_003": {
+    "domain": "savings_accounts",
+    "product": "gold_saver_account",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "rates",
+      "transactions"
+    ]
+  },
+  "doc_business_savings_accounts_gold_saver_account_004": {
+    "domain": "savings_accounts",
+    "product": "gold_saver_account",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_gold_saver_account_005": {
+    "domain": "savings_accounts",
+    "product": "gold_saver_account",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_business_savings_accounts_gold_saver_account_006": {
+    "domain": "savings_accounts",
+    "product": "gold_saver_account",
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_gold_saver_account_007": {
+    "domain": "savings_accounts",
+    "product": "gold_saver_account",
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_gold_saver_account_008": {
+    "domain": "savings_accounts",
+    "product": "gold_saver_account",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_gold_saver_account_009": {
+    "domain": "savings_accounts",
+    "product": "gold_saver_account",
+    "segment": "business",
+    "topics": [
+      "rates",
+      "rewards"
+    ]
+  },
+  "doc_business_savings_accounts_joint_business_holders_+_user_roles_001": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_joint_business_holders_+_user_roles_002": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_joint_business_holders_+_user_roles_003": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "security"
+    ]
+  },
+  "doc_business_savings_accounts_joint_business_holders_+_user_roles_004": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_joint_business_holders_+_user_roles_005": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_business_savings_accounts_joint_business_holders_+_user_roles_006": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "security"
+    ]
+  },
+  "doc_business_savings_accounts_joint_business_holders_+_user_roles_007": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_joint_business_holders_+_user_roles_008": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_joint_business_holders_+_user_roles_009": {
+    "domain": "savings_accounts",
+    "product": null,
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_platinum_reserve_account_001": {
+    "domain": "savings_accounts",
+    "product": "platinum_reserve_account",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_platinum_reserve_account_002": {
+    "domain": "savings_accounts",
+    "product": "platinum_reserve_account",
+    "segment": "business",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_business_savings_accounts_platinum_reserve_account_003": {
+    "domain": "savings_accounts",
+    "product": "platinum_reserve_account",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_platinum_reserve_account_004": {
+    "domain": "savings_accounts",
+    "product": "platinum_reserve_account",
+    "segment": "business",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_business_savings_accounts_platinum_reserve_account_005": {
+    "domain": "savings_accounts",
+    "product": "platinum_reserve_account",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_platinum_reserve_account_006": {
+    "domain": "savings_accounts",
+    "product": "platinum_reserve_account",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_platinum_reserve_account_007": {
+    "domain": "savings_accounts",
+    "product": "platinum_reserve_account",
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_platinum_reserve_account_008": {
+    "domain": "savings_accounts",
+    "product": "platinum_reserve_account",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_business_savings_accounts_platinum_reserve_account_009": {
+    "domain": "savings_accounts",
+    "product": "platinum_reserve_account",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_platinum_reserve_account_010": {
+    "domain": "savings_accounts",
+    "product": "platinum_reserve_account",
+    "segment": "business",
+    "topics": [
+      "rates",
+      "rewards"
+    ]
+  },
+  "doc_business_savings_accounts_silver_plus_saver_001": {
+    "domain": "savings_accounts",
+    "product": "silver_plus_saver",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_silver_plus_saver_002": {
+    "domain": "savings_accounts",
+    "product": "silver_plus_saver",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_silver_plus_saver_003": {
+    "domain": "savings_accounts",
+    "product": "silver_plus_saver",
+    "segment": "business",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_business_savings_accounts_silver_plus_saver_004": {
+    "domain": "savings_accounts",
+    "product": "silver_plus_saver",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_business_savings_accounts_silver_plus_saver_005": {
+    "domain": "savings_accounts",
+    "product": "silver_plus_saver",
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_silver_plus_saver_006": {
+    "domain": "savings_accounts",
+    "product": "silver_plus_saver",
+    "segment": "business",
+    "topics": [
+      "rates",
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_silver_plus_saver_007": {
+    "domain": "savings_accounts",
+    "product": "silver_plus_saver",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_silver_saver_account_001": {
+    "domain": "savings_accounts",
+    "product": "silver_saver_account",
+    "segment": "business",
+    "topics": [
+      "product_overview",
+      "rates",
+      "transactions"
+    ]
+  },
+  "doc_business_savings_accounts_silver_saver_account_002": {
+    "domain": "savings_accounts",
+    "product": "silver_saver_account",
+    "segment": "business",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_business_savings_accounts_silver_saver_account_003": {
+    "domain": "savings_accounts",
+    "product": "silver_saver_account",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_business_savings_accounts_silver_saver_account_004": {
+    "domain": "savings_accounts",
+    "product": "silver_saver_account",
+    "segment": "business",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_business_savings_accounts_silver_saver_account_005": {
+    "domain": "savings_accounts",
+    "product": "silver_saver_account",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_business_savings_accounts_silver_saver_account_006": {
+    "domain": "savings_accounts",
+    "product": "silver_saver_account",
+    "segment": "business",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_business_savings_accounts_silver_saver_account_007": {
+    "domain": "savings_accounts",
+    "product": "silver_saver_account",
+    "segment": "business",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_business_savings_accounts_silver_saver_account_008": {
+    "domain": "savings_accounts",
+    "product": "silver_saver_account",
+    "segment": "business",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_bronze_001": {
+    "domain": "bnpl",
+    "product": "bnpl_bronze",
+    "segment": "personal",
+    "topics": [
+      "application",
+      "product_overview"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_bronze_002": {
+    "domain": "bnpl",
+    "product": "bnpl_bronze",
+    "segment": "personal",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_bronze_003": {
+    "domain": "bnpl",
+    "product": "bnpl_bronze",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_bronze_004": {
+    "domain": "bnpl",
+    "product": "bnpl_bronze",
+    "segment": "personal",
+    "topics": [
+      "rates",
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_bronze_005": {
+    "domain": "bnpl",
+    "product": "bnpl_bronze",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "limits"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_bronze_006": {
+    "domain": "bnpl",
+    "product": "bnpl_bronze",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_bronze_007": {
+    "domain": "bnpl",
+    "product": "bnpl_bronze",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_bronze_008": {
+    "domain": "bnpl",
+    "product": "bnpl_bronze",
+    "segment": "personal",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_diamond_001": {
+    "domain": "bnpl",
+    "product": "bnpl_diamond",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "product_overview"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_diamond_002": {
+    "domain": "bnpl",
+    "product": "bnpl_diamond",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_diamond_003": {
+    "domain": "bnpl",
+    "product": "bnpl_diamond",
+    "segment": "personal",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_diamond_004": {
+    "domain": "bnpl",
+    "product": "bnpl_diamond",
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_diamond_005": {
+    "domain": "bnpl",
+    "product": "bnpl_diamond",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "rates",
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_diamond_006": {
+    "domain": "bnpl",
+    "product": "bnpl_diamond",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_diamond_007": {
+    "domain": "bnpl",
+    "product": "bnpl_diamond",
+    "segment": "personal",
+    "topics": [
+      "disputes"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_diamond_008": {
+    "domain": "bnpl",
+    "product": "bnpl_diamond",
+    "segment": "personal",
+    "topics": [
+      "application"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_gold_001": {
+    "domain": "bnpl",
+    "product": "bnpl_gold",
+    "segment": "personal",
+    "topics": [
+      "application",
+      "product_overview"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_gold_002": {
+    "domain": "bnpl",
+    "product": "bnpl_gold",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "limits"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_gold_003": {
+    "domain": "bnpl",
+    "product": "bnpl_gold",
+    "segment": "personal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_gold_004": {
+    "domain": "bnpl",
+    "product": "bnpl_gold",
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_gold_005": {
+    "domain": "bnpl",
+    "product": "bnpl_gold",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_gold_006": {
+    "domain": "bnpl",
+    "product": "bnpl_gold",
+    "segment": "personal",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_gold_007": {
+    "domain": "bnpl",
+    "product": "bnpl_gold",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_gold_008": {
+    "domain": "bnpl",
+    "product": "bnpl_gold",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_management_dashboard_001": {
+    "domain": "bnpl",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_management_dashboard_002": {
+    "domain": "bnpl",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_management_dashboard_003": {
+    "domain": "bnpl",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_management_dashboard_004": {
+    "domain": "bnpl",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_management_dashboard_005": {
+    "domain": "bnpl",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "application",
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_management_dashboard_006": {
+    "domain": "bnpl",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "limits",
+      "rates",
+      "rewards"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_management_dashboard_007": {
+    "domain": "bnpl",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_management_dashboard_008": {
+    "domain": "bnpl",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_platinum_001": {
+    "domain": "bnpl",
+    "product": "bnpl_platinum",
+    "segment": "personal",
+    "topics": [
+      "application",
+      "product_overview"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_platinum_002": {
+    "domain": "bnpl",
+    "product": "bnpl_platinum",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_platinum_003": {
+    "domain": "bnpl",
+    "product": "bnpl_platinum",
+    "segment": "personal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_platinum_004": {
+    "domain": "bnpl",
+    "product": "bnpl_platinum",
+    "segment": "personal",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_platinum_005": {
+    "domain": "bnpl",
+    "product": "bnpl_platinum",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_platinum_006": {
+    "domain": "bnpl",
+    "product": "bnpl_platinum",
+    "segment": "personal",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_platinum_007": {
+    "domain": "bnpl",
+    "product": "bnpl_platinum",
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_platinum_008": {
+    "domain": "bnpl",
+    "product": "bnpl_platinum",
+    "segment": "personal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_silver_001": {
+    "domain": "bnpl",
+    "product": "bnpl_silver",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_silver_002": {
+    "domain": "bnpl",
+    "product": "bnpl_silver",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_silver_003": {
+    "domain": "bnpl",
+    "product": "bnpl_silver",
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_silver_004": {
+    "domain": "bnpl",
+    "product": "bnpl_silver",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "rates"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_silver_005": {
+    "domain": "bnpl",
+    "product": "bnpl_silver",
+    "segment": "personal",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_silver_006": {
+    "domain": "bnpl",
+    "product": "bnpl_silver",
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_silver_007": {
+    "domain": "bnpl",
+    "product": "bnpl_silver",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "transactions"
+    ]
+  },
+  "doc_buy_now_pay_later_bnpl_silver_008": {
+    "domain": "bnpl",
+    "product": "bnpl_silver",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_blue_account_001": {
+    "domain": "checking_accounts",
+    "product": "blue_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_blue_account_002": {
+    "domain": "checking_accounts",
+    "product": "blue_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_checking_accounts_blue_account_003": {
+    "domain": "checking_accounts",
+    "product": "blue_account",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_blue_account_004": {
+    "domain": "checking_accounts",
+    "product": "blue_account",
+    "segment": "personal",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_checking_accounts_blue_account_005": {
+    "domain": "checking_accounts",
+    "product": "blue_account",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "limits"
+    ]
+  },
+  "doc_checking_accounts_blue_account_006": {
+    "domain": "checking_accounts",
+    "product": "blue_account",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "limits",
+      "transfers"
+    ]
+  },
+  "doc_checking_accounts_blue_account_007": {
+    "domain": "checking_accounts",
+    "product": "blue_account",
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_checking_accounts_blue_account_008": {
+    "domain": "checking_accounts",
+    "product": "blue_account",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "limits"
+    ]
+  },
+  "doc_checking_accounts_blue_account_009": {
+    "domain": "checking_accounts",
+    "product": "blue_account",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "limits"
+    ]
+  },
+  "doc_checking_accounts_blue_account_010": {
+    "domain": "checking_accounts",
+    "product": "blue_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_blue_account_011": {
+    "domain": "checking_accounts",
+    "product": "blue_account",
+    "segment": "personal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_checking_accounts_blue_account_012": {
+    "domain": "checking_accounts",
+    "product": "blue_account",
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_checking_accounts_bluest_account_001": {
+    "domain": "checking_accounts",
+    "product": "bluest_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_bluest_account_002": {
+    "domain": "checking_accounts",
+    "product": "bluest_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_checking_accounts_bluest_account_003": {
+    "domain": "checking_accounts",
+    "product": "bluest_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_bluest_account_004": {
+    "domain": "checking_accounts",
+    "product": "bluest_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_bluest_account_005": {
+    "domain": "checking_accounts",
+    "product": "bluest_account",
+    "segment": "personal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_checking_accounts_bluest_account_006": {
+    "domain": "checking_accounts",
+    "product": "bluest_account",
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_checking_accounts_bluest_account_007": {
+    "domain": "checking_accounts",
+    "product": "bluest_account",
+    "segment": "personal",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_checking_accounts_bluest_account_008": {
+    "domain": "checking_accounts",
+    "product": "bluest_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_bluest_account_009": {
+    "domain": "checking_accounts",
+    "product": "bluest_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_bluest_account_010": {
+    "domain": "checking_accounts",
+    "product": "bluest_account",
+    "segment": "personal",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_checking_accounts_checking_accounts_(general)_001": {
+    "domain": "checking_accounts",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_checking_accounts_(general)_002": {
+    "domain": "checking_accounts",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "product_overview",
+      "troubleshooting"
+    ]
+  },
+  "doc_checking_accounts_checking_accounts_(general)_003": {
+    "domain": "checking_accounts",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "product_overview",
+      "troubleshooting"
+    ]
+  },
+  "doc_checking_accounts_checking_accounts_(general)_004": {
+    "domain": "checking_accounts",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_checking_accounts_(general)_005": {
+    "domain": "checking_accounts",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_checking_accounts_checking_accounts_(general)_006": {
+    "domain": "checking_accounts",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_checking_accounts_checking_accounts_(general)_007": {
+    "domain": "checking_accounts",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_checking_accounts_checking_accounts_(general)_008": {
+    "domain": "checking_accounts",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_checking_accounts_checking_accounts_(general)_009": {
+    "domain": "checking_accounts",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "internal_operations",
+      "transactions"
+    ]
+  },
+  "doc_checking_accounts_dark_green_account_001": {
+    "domain": "checking_accounts",
+    "product": "dark_green_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_dark_green_account_002": {
+    "domain": "checking_accounts",
+    "product": "dark_green_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_checking_accounts_dark_green_account_003": {
+    "domain": "checking_accounts",
+    "product": "dark_green_account",
+    "segment": "personal",
+    "topics": [
+      "application",
+      "security"
+    ]
+  },
+  "doc_checking_accounts_dark_green_account_004": {
+    "domain": "checking_accounts",
+    "product": "dark_green_account",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_checking_accounts_dark_green_account_005": {
+    "domain": "checking_accounts",
+    "product": "dark_green_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview",
+      "transactions"
+    ]
+  },
+  "doc_checking_accounts_dark_green_account_006": {
+    "domain": "checking_accounts",
+    "product": "dark_green_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_dark_green_account_007": {
+    "domain": "checking_accounts",
+    "product": "dark_green_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_dark_green_account_008": {
+    "domain": "checking_accounts",
+    "product": "dark_green_account",
+    "segment": "personal",
+    "topics": [
+      "application",
+      "security",
+      "troubleshooting"
+    ]
+  },
+  "doc_checking_accounts_dark_green_account_009": {
+    "domain": "checking_accounts",
+    "product": "dark_green_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_dark_green_account_010": {
+    "domain": "checking_accounts",
+    "product": "dark_green_account",
+    "segment": "personal",
+    "topics": [
+      "referrals"
+    ]
+  },
+  "doc_checking_accounts_evergreen_account_001": {
+    "domain": "checking_accounts",
+    "product": "evergreen_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_evergreen_account_002": {
+    "domain": "checking_accounts",
+    "product": "evergreen_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_checking_accounts_evergreen_account_003": {
+    "domain": "checking_accounts",
+    "product": "evergreen_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_evergreen_account_004": {
+    "domain": "checking_accounts",
+    "product": "evergreen_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_evergreen_account_005": {
+    "domain": "checking_accounts",
+    "product": "evergreen_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_evergreen_account_006": {
+    "domain": "checking_accounts",
+    "product": "evergreen_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "fees"
+    ]
+  },
+  "doc_checking_accounts_evergreen_account_007": {
+    "domain": "checking_accounts",
+    "product": "evergreen_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_evergreen_account_008": {
+    "domain": "checking_accounts",
+    "product": "evergreen_account",
+    "segment": "personal",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_checking_accounts_gold_years_account_001": {
+    "domain": "checking_accounts",
+    "product": "gold_years_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_gold_years_account_002": {
+    "domain": "checking_accounts",
+    "product": "gold_years_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_checking_accounts_gold_years_account_003": {
+    "domain": "checking_accounts",
+    "product": "gold_years_account",
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_checking_accounts_gold_years_account_004": {
+    "domain": "checking_accounts",
+    "product": "gold_years_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_gold_years_account_005": {
+    "domain": "checking_accounts",
+    "product": "gold_years_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_gold_years_account_006": {
+    "domain": "checking_accounts",
+    "product": "gold_years_account",
+    "segment": "personal",
+    "topics": [
+      "security",
+      "transactions"
+    ]
+  },
+  "doc_checking_accounts_gold_years_account_007": {
+    "domain": "checking_accounts",
+    "product": "gold_years_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_gold_years_account_008": {
+    "domain": "checking_accounts",
+    "product": "gold_years_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_gold_years_account_009": {
+    "domain": "checking_accounts",
+    "product": "gold_years_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_gold_years_account_010": {
+    "domain": "checking_accounts",
+    "product": "gold_years_account",
+    "segment": "personal",
+    "topics": [
+      "referrals"
+    ]
+  },
+  "doc_checking_accounts_green_account_(checking)_001": {
+    "domain": "checking_accounts",
+    "product": "green_checking_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_green_account_(checking)_002": {
+    "domain": "checking_accounts",
+    "product": "green_checking_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_checking_accounts_green_account_(checking)_003": {
+    "domain": "checking_accounts",
+    "product": "green_checking_account",
+    "segment": "personal",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_checking_accounts_green_account_(checking)_004": {
+    "domain": "checking_accounts",
+    "product": "green_checking_account",
+    "segment": "personal",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_checking_accounts_green_account_(checking)_005": {
+    "domain": "checking_accounts",
+    "product": "green_checking_account",
+    "segment": "personal",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_checking_accounts_green_account_(checking)_006": {
+    "domain": "checking_accounts",
+    "product": "green_checking_account",
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_checking_accounts_green_account_(checking)_007": {
+    "domain": "checking_accounts",
+    "product": "green_checking_account",
+    "segment": "personal",
+    "topics": [
+      "transactions",
+      "troubleshooting"
+    ]
+  },
+  "doc_checking_accounts_green_account_(checking)_008": {
+    "domain": "checking_accounts",
+    "product": "green_checking_account",
+    "segment": "personal",
+    "topics": [
+      "transactions",
+      "troubleshooting"
+    ]
+  },
+  "doc_checking_accounts_green_account_(checking)_009": {
+    "domain": "checking_accounts",
+    "product": "green_checking_account",
+    "segment": "personal",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_checking_accounts_green_account_(checking)_010": {
+    "domain": "checking_accounts",
+    "product": "green_checking_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_green_account_(checking)_011": {
+    "domain": "checking_accounts",
+    "product": "green_checking_account",
+    "segment": "personal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_checking_accounts_green_account_(checking)_012": {
+    "domain": "checking_accounts",
+    "product": "green_checking_account",
+    "segment": "personal",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_checking_accounts_green_fee-free_account_001": {
+    "domain": "checking_accounts",
+    "product": "green_fee_free_account",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_green_fee-free_account_002": {
+    "domain": "checking_accounts",
+    "product": "green_fee_free_account",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_green_fee-free_account_003": {
+    "domain": "checking_accounts",
+    "product": "green_fee_free_account",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_green_fee-free_account_004": {
+    "domain": "checking_accounts",
+    "product": "green_fee_free_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "fees"
+    ]
+  },
+  "doc_checking_accounts_green_fee-free_account_005": {
+    "domain": "checking_accounts",
+    "product": "green_fee_free_account",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_green_fee-free_account_006": {
+    "domain": "checking_accounts",
+    "product": "green_fee_free_account",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_green_fee-free_account_007": {
+    "domain": "checking_accounts",
+    "product": "green_fee_free_account",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "referrals"
+    ]
+  },
+  "doc_checking_accounts_light_blue_account_001": {
+    "domain": "checking_accounts",
+    "product": "light_blue_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_light_blue_account_002": {
+    "domain": "checking_accounts",
+    "product": "light_blue_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_light_blue_account_003": {
+    "domain": "checking_accounts",
+    "product": "light_blue_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_checking_accounts_light_blue_account_004": {
+    "domain": "checking_accounts",
+    "product": "light_blue_account",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_light_blue_account_005": {
+    "domain": "checking_accounts",
+    "product": "light_blue_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_light_blue_account_006": {
+    "domain": "checking_accounts",
+    "product": "light_blue_account",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "transactions"
+    ]
+  },
+  "doc_checking_accounts_light_blue_account_007": {
+    "domain": "checking_accounts",
+    "product": "light_blue_account",
+    "segment": "personal",
+    "topics": [
+      "referrals"
+    ]
+  },
+  "doc_checking_accounts_light_green_account_001": {
+    "domain": "checking_accounts",
+    "product": "light_green_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_light_green_account_002": {
+    "domain": "checking_accounts",
+    "product": "light_green_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_checking_accounts_light_green_account_003": {
+    "domain": "checking_accounts",
+    "product": "light_green_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_checking_accounts_light_green_account_004": {
+    "domain": "checking_accounts",
+    "product": "light_green_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_checking_accounts_light_green_account_005": {
+    "domain": "checking_accounts",
+    "product": "light_green_account",
+    "segment": "personal",
+    "topics": [
+      "limits",
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_light_green_account_006": {
+    "domain": "checking_accounts",
+    "product": "light_green_account",
+    "segment": "personal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_checking_accounts_light_green_account_007": {
+    "domain": "checking_accounts",
+    "product": "light_green_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_light_green_account_008": {
+    "domain": "checking_accounts",
+    "product": "light_green_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_light_green_account_009": {
+    "domain": "checking_accounts",
+    "product": "light_green_account",
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_checking_accounts_light_green_account_010": {
+    "domain": "checking_accounts",
+    "product": "light_green_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_light_green_account_011": {
+    "domain": "checking_accounts",
+    "product": "light_green_account",
+    "segment": "personal",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_checking_accounts_light_green_account_012": {
+    "domain": "checking_accounts",
+    "product": "light_green_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_light_green_account_013": {
+    "domain": "checking_accounts",
+    "product": "light_green_account",
+    "segment": "personal",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_checking_accounts_purple_account_001": {
+    "domain": "checking_accounts",
+    "product": "purple_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_purple_account_002": {
+    "domain": "checking_accounts",
+    "product": "purple_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_checking_accounts_purple_account_003": {
+    "domain": "checking_accounts",
+    "product": "purple_account",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "transactions"
+    ]
+  },
+  "doc_checking_accounts_purple_account_004": {
+    "domain": "checking_accounts",
+    "product": "purple_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_purple_account_005": {
+    "domain": "checking_accounts",
+    "product": "purple_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_purple_account_006": {
+    "domain": "checking_accounts",
+    "product": "purple_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_purple_account_007": {
+    "domain": "checking_accounts",
+    "product": "purple_account",
+    "segment": "personal",
+    "topics": [
+      "replacement"
+    ]
+  },
+  "doc_checking_accounts_purple_account_008": {
+    "domain": "checking_accounts",
+    "product": "purple_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_purple_account_009": {
+    "domain": "checking_accounts",
+    "product": "purple_account",
+    "segment": "personal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_checking_accounts_purple_account_010": {
+    "domain": "checking_accounts",
+    "product": "purple_account",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "troubleshooting"
+    ]
+  },
+  "doc_checking_accounts_purple_account_011": {
+    "domain": "checking_accounts",
+    "product": "purple_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_checking_accounts_purple_account_012": {
+    "domain": "checking_accounts",
+    "product": "purple_account",
+    "segment": "personal",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_credit_cards_bronze_rewards_card_001": {
+    "domain": "credit_cards",
+    "product": "bronze_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "application",
+      "eligibility",
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_bronze_rewards_card_002": {
+    "domain": "credit_cards",
+    "product": "bronze_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_bronze_rewards_card_003": {
+    "domain": "credit_cards",
+    "product": "bronze_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_bronze_rewards_card_004": {
+    "domain": "credit_cards",
+    "product": "bronze_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_bronze_rewards_card_005": {
+    "domain": "credit_cards",
+    "product": "bronze_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_bronze_rewards_card_006": {
+    "domain": "credit_cards",
+    "product": "bronze_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "limits",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_bronze_rewards_card_007": {
+    "domain": "credit_cards",
+    "product": "bronze_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_bronze_rewards_card_008": {
+    "domain": "credit_cards",
+    "product": "bronze_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rates",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_credit_card_account_logistics_001": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_credit_cards_credit_card_account_logistics_002": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_credit_cards_credit_card_account_logistics_003": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_credit_cards_credit_card_account_logistics_004": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_credit_cards_credit_card_account_logistics_005": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_credit_cards_credit_card_account_logistics_006": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "internal_operations",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_credit_card_account_logistics_007": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_credit_cards_credit_card_account_logistics_008": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_credit_cards_credit_card_account_logistics_009": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "internal_operations",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_credit_card_replacements_001": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "internal_operations",
+      "replacement"
+    ]
+  },
+  "doc_credit_cards_credit_card_replacements_002": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "replacement"
+    ]
+  },
+  "doc_credit_cards_credit_card_replacements_003": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "replacement"
+    ]
+  },
+  "doc_credit_cards_credit_card_replacements_004": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "replacement",
+      "troubleshooting"
+    ]
+  },
+  "doc_credit_cards_credit_card_replacements_005": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "internal_operations",
+      "replacement"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_001": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "internal_operations",
+      "referrals"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_002": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "referrals"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_003": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "disputes",
+      "internal_operations",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_004": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "application",
+      "disputes",
+      "internal_operations",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_005": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_006": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "internal_operations",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_007": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_008": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_009": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "internal_operations",
+      "referrals"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_010": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "internal_operations",
+      "transactions",
+      "troubleshooting"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_011": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "internal_operations",
+      "troubleshooting"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_012": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "internal_operations",
+      "troubleshooting"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_013": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_014": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "disputes",
+      "internal_operations",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_015": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "internal_operations"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_016": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "disputes",
+      "internal_operations"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_017": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "application",
+      "internal_operations",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_018": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "disputes",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_019": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_020": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "referrals",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_021": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "rewards",
+      "troubleshooting"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_022": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_023": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_024": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_credit_cards_(general)_025": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_crypto-cash_back_001": {
+    "domain": "credit_cards",
+    "product": "crypto_cash_back",
+    "segment": "personal",
+    "topics": [
+      "application",
+      "eligibility",
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_crypto-cash_back_002": {
+    "domain": "credit_cards",
+    "product": "crypto_cash_back",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_crypto-cash_back_003": {
+    "domain": "credit_cards",
+    "product": "crypto_cash_back",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_crypto-cash_back_004": {
+    "domain": "credit_cards",
+    "product": "crypto_cash_back",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_crypto-cash_back_005": {
+    "domain": "credit_cards",
+    "product": "crypto_cash_back",
+    "segment": "personal",
+    "topics": [
+      "rates",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_crypto-cash_back_006": {
+    "domain": "credit_cards",
+    "product": "crypto_cash_back",
+    "segment": "personal",
+    "topics": [
+      "rewards",
+      "security"
+    ]
+  },
+  "doc_credit_cards_crypto-cash_back_007": {
+    "domain": "credit_cards",
+    "product": "crypto_cash_back",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_crypto-cash_back_008": {
+    "domain": "credit_cards",
+    "product": "crypto_cash_back",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_crypto-cash_back_009": {
+    "domain": "credit_cards",
+    "product": "crypto_cash_back",
+    "segment": "personal",
+    "topics": [
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_diamond_elite_card_001": {
+    "domain": "credit_cards",
+    "product": "diamond_elite_card",
+    "segment": "personal",
+    "topics": [
+      "application",
+      "eligibility",
+      "product_overview"
+    ]
+  },
+  "doc_credit_cards_diamond_elite_card_002": {
+    "domain": "credit_cards",
+    "product": "diamond_elite_card",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_credit_cards_diamond_elite_card_003": {
+    "domain": "credit_cards",
+    "product": "diamond_elite_card",
+    "segment": "personal",
+    "topics": [
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_diamond_elite_card_004": {
+    "domain": "credit_cards",
+    "product": "diamond_elite_card",
+    "segment": "personal",
+    "topics": [
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_diamond_elite_card_005": {
+    "domain": "credit_cards",
+    "product": "diamond_elite_card",
+    "segment": "personal",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_credit_cards_diamond_elite_card_006": {
+    "domain": "credit_cards",
+    "product": "diamond_elite_card",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "product_overview"
+    ]
+  },
+  "doc_credit_cards_diamond_elite_card_007": {
+    "domain": "credit_cards",
+    "product": "diamond_elite_card",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_credit_cards_diamond_elite_card_008": {
+    "domain": "credit_cards",
+    "product": "diamond_elite_card",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_diamond_elite_card_009": {
+    "domain": "credit_cards",
+    "product": "diamond_elite_card",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_ecocard_001": {
+    "domain": "credit_cards",
+    "product": "ecocard",
+    "segment": "personal",
+    "topics": [
+      "application",
+      "eligibility",
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_ecocard_002": {
+    "domain": "credit_cards",
+    "product": "ecocard",
+    "segment": "personal",
+    "topics": [
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_ecocard_003": {
+    "domain": "credit_cards",
+    "product": "ecocard",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_ecocard_004": {
+    "domain": "credit_cards",
+    "product": "ecocard",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_credit_cards_ecocard_005": {
+    "domain": "credit_cards",
+    "product": "ecocard",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_ecocard_006": {
+    "domain": "credit_cards",
+    "product": "ecocard",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_credit_cards_ecocard_007": {
+    "domain": "credit_cards",
+    "product": "ecocard",
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_ecocard_008": {
+    "domain": "credit_cards",
+    "product": "ecocard",
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_ecocard_009": {
+    "domain": "credit_cards",
+    "product": "ecocard",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_ecocard_010": {
+    "domain": "credit_cards",
+    "product": "ecocard",
+    "segment": "personal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_credit_cards_ecocard_011": {
+    "domain": "credit_cards",
+    "product": "ecocard",
+    "segment": "personal",
+    "topics": [
+      "referrals",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_gold_rewards_card_001": {
+    "domain": "credit_cards",
+    "product": "gold_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "application",
+      "eligibility",
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_gold_rewards_card_002": {
+    "domain": "credit_cards",
+    "product": "gold_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_gold_rewards_card_003": {
+    "domain": "credit_cards",
+    "product": "gold_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_gold_rewards_card_004": {
+    "domain": "credit_cards",
+    "product": "gold_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_gold_rewards_card_005": {
+    "domain": "credit_cards",
+    "product": "gold_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_platinum_rewards_card_001": {
+    "domain": "credit_cards",
+    "product": "platinum_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "application",
+      "eligibility",
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_platinum_rewards_card_002": {
+    "domain": "credit_cards",
+    "product": "platinum_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_platinum_rewards_card_003": {
+    "domain": "credit_cards",
+    "product": "platinum_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "fraud",
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_platinum_rewards_card_004": {
+    "domain": "credit_cards",
+    "product": "platinum_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "fraud",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_platinum_rewards_card_005": {
+    "domain": "credit_cards",
+    "product": "platinum_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_platinum_rewards_card_006": {
+    "domain": "credit_cards",
+    "product": "platinum_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_platinum_rewards_card_007": {
+    "domain": "credit_cards",
+    "product": "platinum_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_platinum_rewards_card_008": {
+    "domain": "credit_cards",
+    "product": "platinum_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "referrals",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_platinum_rewards_card_009": {
+    "domain": "credit_cards",
+    "product": "platinum_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_platinum_rewards_card_010": {
+    "domain": "credit_cards",
+    "product": "platinum_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_silver_rewards_card_001": {
+    "domain": "credit_cards",
+    "product": "silver_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "application",
+      "eligibility",
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_silver_rewards_card_002": {
+    "domain": "credit_cards",
+    "product": "silver_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_silver_rewards_card_003": {
+    "domain": "credit_cards",
+    "product": "silver_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_silver_rewards_card_004": {
+    "domain": "credit_cards",
+    "product": "silver_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_silver_rewards_card_005": {
+    "domain": "credit_cards",
+    "product": "silver_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_silver_rewards_card_006": {
+    "domain": "credit_cards",
+    "product": "silver_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_silver_rewards_card_007": {
+    "domain": "credit_cards",
+    "product": "silver_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_silver_rewards_card_008": {
+    "domain": "credit_cards",
+    "product": "silver_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_silver_rewards_card_009": {
+    "domain": "credit_cards",
+    "product": "silver_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rates",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_silver_rewards_card_010": {
+    "domain": "credit_cards",
+    "product": "silver_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "rewards",
+      "transactions"
+    ]
+  },
+  "doc_credit_cards_silver_rewards_card_011": {
+    "domain": "credit_cards",
+    "product": "silver_rewards_card",
+    "segment": "personal",
+    "topics": [
+      "referrals",
+      "rewards"
+    ]
+  },
+  "doc_credit_cards_virtual_card_management_001": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_credit_cards_virtual_card_management_002": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "troubleshooting"
+    ]
+  },
+  "doc_credit_cards_virtual_card_management_003": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_credit_cards_virtual_card_management_004": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_credit_cards_virtual_card_management_005": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "security"
+    ]
+  },
+  "doc_credit_cards_virtual_card_management_006": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_credit_cards_virtual_card_management_007": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "security"
+    ]
+  },
+  "doc_credit_cards_virtual_card_management_008": {
+    "domain": "credit_cards",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_customer_support_special_support_codes_001": {
+    "domain": "customer_profile",
+    "product": null,
+    "segment": "personal",
+    "topics": [
+      "internal_operations"
+    ]
+  },
+  "doc_everyone_pay_everyone_pay_001": {
+    "domain": "payments",
+    "product": "everyone_pay",
+    "segment": "universal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_everyone_pay_everyone_pay_002": {
+    "domain": "payments",
+    "product": "everyone_pay",
+    "segment": "universal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_everyone_pay_everyone_pay_003": {
+    "domain": "payments",
+    "product": "everyone_pay",
+    "segment": "universal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_everyone_pay_everyone_pay_004": {
+    "domain": "payments",
+    "product": "everyone_pay",
+    "segment": "universal",
+    "topics": [
+      "security"
+    ]
+  },
+  "doc_everyone_pay_everyone_pay_005": {
+    "domain": "payments",
+    "product": "everyone_pay",
+    "segment": "universal",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_everyone_pay_everyone_pay_006": {
+    "domain": "payments",
+    "product": "everyone_pay",
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_everyone_pay_007": {
+    "domain": "payments",
+    "product": "everyone_pay",
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_everyone_pay_008": {
+    "domain": "payments",
+    "product": "everyone_pay",
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_everyone_pay_009": {
+    "domain": "payments",
+    "product": "everyone_pay",
+    "segment": "universal",
+    "topics": [
+      "security"
+    ]
+  },
+  "doc_everyone_pay_everyone_pay_010": {
+    "domain": "payments",
+    "product": "everyone_pay",
+    "segment": "universal",
+    "topics": [
+      "security"
+    ]
+  },
+  "doc_everyone_pay_everyone_pay_011": {
+    "domain": "payments",
+    "product": "everyone_pay",
+    "segment": "universal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_everyone_pay_everyone_pay_012": {
+    "domain": "payments",
+    "product": "everyone_pay",
+    "segment": "universal",
+    "topics": [
+      "transactions",
+      "troubleshooting"
+    ]
+  },
+  "doc_everyone_pay_everyone_pay_013": {
+    "domain": "payments",
+    "product": "everyone_pay",
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_everyone_pay_014": {
+    "domain": "payments",
+    "product": "everyone_pay",
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_everyone_pay_015": {
+    "domain": "payments",
+    "product": "everyone_pay",
+    "segment": "universal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_everyone_pay_qr_transfers_001": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "product_overview",
+      "transfers"
+    ]
+  },
+  "doc_everyone_pay_qr_transfers_002": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_everyone_pay_qr_transfers_003": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_qr_transfers_004": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "troubleshooting"
+    ]
+  },
+  "doc_everyone_pay_qr_transfers_005": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "troubleshooting"
+    ]
+  },
+  "doc_everyone_pay_qr_transfers_006": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_everyone_pay_qr_transfers_007": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "security",
+      "transfers"
+    ]
+  },
+  "doc_everyone_pay_scheduled_payments_001": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "product_overview",
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_scheduled_payments_002": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_scheduled_payments_003": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_scheduled_payments_004": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_everyone_pay_scheduled_payments_005": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transactions",
+      "troubleshooting"
+    ]
+  },
+  "doc_everyone_pay_scheduled_payments_006": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_scheduled_payments_007": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_scheduled_payments_008": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_sending_limits_001": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "limits",
+      "product_overview"
+    ]
+  },
+  "doc_everyone_pay_sending_limits_002": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_everyone_pay_sending_limits_003": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_everyone_pay_sending_limits_004": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "limits",
+      "transfers"
+    ]
+  },
+  "doc_everyone_pay_sending_limits_005": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_everyone_pay_sending_limits_006": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_everyone_pay_sending_limits_007": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "limits"
+    ]
+  },
+  "doc_everyone_pay_split-the-bill_001": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "product_overview",
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_split-the-bill_002": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_split-the-bill_003": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_split-the-bill_004": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_split-the-bill_005": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transactions",
+      "troubleshooting"
+    ]
+  },
+  "doc_everyone_pay_split-the-bill_006": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_everyone_pay_split-the-bill_007": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_split-the-bill_008": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_everyone_pay_user_blocking_001": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "product_overview",
+      "security"
+    ]
+  },
+  "doc_everyone_pay_user_blocking_002": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "security"
+    ]
+  },
+  "doc_everyone_pay_user_blocking_003": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "security"
+    ]
+  },
+  "doc_everyone_pay_user_blocking_004": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "security"
+    ]
+  },
+  "doc_everyone_pay_user_blocking_005": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "security"
+    ]
+  },
+  "doc_everyone_pay_user_blocking_006": {
+    "domain": "payments",
+    "product": null,
+    "segment": "universal",
+    "topics": [
+      "security",
+      "transactions"
+    ]
+  },
+  "doc_personal_subscriptions_rho_bank_plus_001": {
+    "domain": "subscriptions",
+    "product": "rho_bank_plus",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_personal_subscriptions_rho_bank_plus_002": {
+    "domain": "subscriptions",
+    "product": "rho_bank_plus",
+    "segment": "personal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_savings_accounts_bronze_account_001": {
+    "domain": "savings_accounts",
+    "product": "bronze_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_bronze_account_002": {
+    "domain": "savings_accounts",
+    "product": "bronze_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_bronze_account_003": {
+    "domain": "savings_accounts",
+    "product": "bronze_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_savings_accounts_bronze_account_004": {
+    "domain": "savings_accounts",
+    "product": "bronze_account",
+    "segment": "personal",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_savings_accounts_bronze_account_005": {
+    "domain": "savings_accounts",
+    "product": "bronze_account",
+    "segment": "personal",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_savings_accounts_bronze_account_006": {
+    "domain": "savings_accounts",
+    "product": "bronze_account",
+    "segment": "personal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_savings_accounts_bronze_account_007": {
+    "domain": "savings_accounts",
+    "product": "bronze_account",
+    "segment": "personal",
+    "topics": [
+      "rates",
+      "transactions"
+    ]
+  },
+  "doc_savings_accounts_bronze_account_008": {
+    "domain": "savings_accounts",
+    "product": "bronze_account",
+    "segment": "personal",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_savings_accounts_bronze_account_009": {
+    "domain": "savings_accounts",
+    "product": "bronze_account",
+    "segment": "personal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_savings_accounts_diamond_elite_account_001": {
+    "domain": "savings_accounts",
+    "product": "diamond_elite_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_diamond_elite_account_002": {
+    "domain": "savings_accounts",
+    "product": "diamond_elite_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_diamond_elite_account_003": {
+    "domain": "savings_accounts",
+    "product": "diamond_elite_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_savings_accounts_diamond_elite_account_004": {
+    "domain": "savings_accounts",
+    "product": "diamond_elite_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_savings_accounts_diamond_elite_account_005": {
+    "domain": "savings_accounts",
+    "product": "diamond_elite_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_diamond_elite_account_006": {
+    "domain": "savings_accounts",
+    "product": "diamond_elite_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_diamond_elite_account_007": {
+    "domain": "savings_accounts",
+    "product": "diamond_elite_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_diamond_elite_account_008": {
+    "domain": "savings_accounts",
+    "product": "diamond_elite_account",
+    "segment": "personal",
+    "topics": [
+      "application",
+      "troubleshooting"
+    ]
+  },
+  "doc_savings_accounts_diamond_elite_account_009": {
+    "domain": "savings_accounts",
+    "product": "diamond_elite_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_diamond_elite_account_010": {
+    "domain": "savings_accounts",
+    "product": "diamond_elite_account",
+    "segment": "personal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_savings_accounts_diamond_elite_account_011": {
+    "domain": "savings_accounts",
+    "product": "diamond_elite_account",
+    "segment": "personal",
+    "topics": [
+      "rates",
+      "rewards"
+    ]
+  },
+  "doc_savings_accounts_gold_account_001": {
+    "domain": "savings_accounts",
+    "product": "gold_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_gold_account_002": {
+    "domain": "savings_accounts",
+    "product": "gold_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_gold_account_003": {
+    "domain": "savings_accounts",
+    "product": "gold_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_savings_accounts_gold_account_004": {
+    "domain": "savings_accounts",
+    "product": "gold_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_gold_account_005": {
+    "domain": "savings_accounts",
+    "product": "gold_account",
+    "segment": "personal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_savings_accounts_gold_account_006": {
+    "domain": "savings_accounts",
+    "product": "gold_account",
+    "segment": "personal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_savings_accounts_gold_account_007": {
+    "domain": "savings_accounts",
+    "product": "gold_account",
+    "segment": "personal",
+    "topics": [
+      "transfers",
+      "troubleshooting"
+    ]
+  },
+  "doc_savings_accounts_gold_account_008": {
+    "domain": "savings_accounts",
+    "product": "gold_account",
+    "segment": "personal",
+    "topics": [
+      "fees",
+      "transfers",
+      "troubleshooting"
+    ]
+  },
+  "doc_savings_accounts_gold_account_009": {
+    "domain": "savings_accounts",
+    "product": "gold_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "rates"
+    ]
+  },
+  "doc_savings_accounts_gold_account_010": {
+    "domain": "savings_accounts",
+    "product": "gold_account",
+    "segment": "personal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_savings_accounts_gold_account_011": {
+    "domain": "savings_accounts",
+    "product": "gold_account",
+    "segment": "personal",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_savings_accounts_gold_account_012": {
+    "domain": "savings_accounts",
+    "product": "gold_account",
+    "segment": "personal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_savings_accounts_gold_account_013": {
+    "domain": "savings_accounts",
+    "product": "gold_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_savings_accounts_gold_account_014": {
+    "domain": "savings_accounts",
+    "product": "gold_account",
+    "segment": "personal",
+    "topics": [
+      "rates",
+      "rewards"
+    ]
+  },
+  "doc_savings_accounts_gold_plus_account_001": {
+    "domain": "savings_accounts",
+    "product": "gold_plus_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_gold_plus_account_002": {
+    "domain": "savings_accounts",
+    "product": "gold_plus_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_gold_plus_account_003": {
+    "domain": "savings_accounts",
+    "product": "gold_plus_account",
+    "segment": "personal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_savings_accounts_gold_plus_account_004": {
+    "domain": "savings_accounts",
+    "product": "gold_plus_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_gold_plus_account_005": {
+    "domain": "savings_accounts",
+    "product": "gold_plus_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_gold_plus_account_006": {
+    "domain": "savings_accounts",
+    "product": "gold_plus_account",
+    "segment": "personal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_savings_accounts_gold_plus_account_007": {
+    "domain": "savings_accounts",
+    "product": "gold_plus_account",
+    "segment": "personal",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_savings_accounts_gold_plus_account_008": {
+    "domain": "savings_accounts",
+    "product": "gold_plus_account",
+    "segment": "personal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_savings_accounts_gold_plus_account_009": {
+    "domain": "savings_accounts",
+    "product": "gold_plus_account",
+    "segment": "personal",
+    "topics": [
+      "rates",
+      "rewards"
+    ]
+  },
+  "doc_savings_accounts_green_account_(savings)_001": {
+    "domain": "savings_accounts",
+    "product": "green_savings_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_green_account_(savings)_002": {
+    "domain": "savings_accounts",
+    "product": "green_savings_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_green_account_(savings)_003": {
+    "domain": "savings_accounts",
+    "product": "green_savings_account",
+    "segment": "personal",
+    "topics": [
+      "rates",
+      "rewards"
+    ]
+  },
+  "doc_savings_accounts_green_account_(savings)_004": {
+    "domain": "savings_accounts",
+    "product": "green_savings_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_green_account_(savings)_005": {
+    "domain": "savings_accounts",
+    "product": "green_savings_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_green_account_(savings)_006": {
+    "domain": "savings_accounts",
+    "product": "green_savings_account",
+    "segment": "personal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_savings_accounts_green_account_(savings)_007": {
+    "domain": "savings_accounts",
+    "product": "green_savings_account",
+    "segment": "personal",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_savings_accounts_green_account_(savings)_008": {
+    "domain": "savings_accounts",
+    "product": "green_savings_account",
+    "segment": "personal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_savings_accounts_green_account_(savings)_009": {
+    "domain": "savings_accounts",
+    "product": "green_savings_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_platinum_account_001": {
+    "domain": "savings_accounts",
+    "product": "platinum_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_platinum_account_002": {
+    "domain": "savings_accounts",
+    "product": "platinum_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_platinum_account_003": {
+    "domain": "savings_accounts",
+    "product": "platinum_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility"
+    ]
+  },
+  "doc_savings_accounts_platinum_account_004": {
+    "domain": "savings_accounts",
+    "product": "platinum_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_platinum_account_005": {
+    "domain": "savings_accounts",
+    "product": "platinum_account",
+    "segment": "personal",
+    "topics": [
+      "transactions"
+    ]
+  },
+  "doc_savings_accounts_platinum_account_006": {
+    "domain": "savings_accounts",
+    "product": "platinum_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_platinum_account_007": {
+    "domain": "savings_accounts",
+    "product": "platinum_account",
+    "segment": "personal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_savings_accounts_platinum_account_008": {
+    "domain": "savings_accounts",
+    "product": "platinum_account",
+    "segment": "personal",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_savings_accounts_platinum_account_009": {
+    "domain": "savings_accounts",
+    "product": "platinum_account",
+    "segment": "personal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_savings_accounts_platinum_account_010": {
+    "domain": "savings_accounts",
+    "product": "platinum_account",
+    "segment": "personal",
+    "topics": [
+      "rates",
+      "rewards"
+    ]
+  },
+  "doc_savings_accounts_platinum_plus_account_001": {
+    "domain": "savings_accounts",
+    "product": "platinum_plus_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_platinum_plus_account_002": {
+    "domain": "savings_accounts",
+    "product": "platinum_plus_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_platinum_plus_account_003": {
+    "domain": "savings_accounts",
+    "product": "platinum_plus_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_platinum_plus_account_004": {
+    "domain": "savings_accounts",
+    "product": "platinum_plus_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_platinum_plus_account_005": {
+    "domain": "savings_accounts",
+    "product": "platinum_plus_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_platinum_plus_account_006": {
+    "domain": "savings_accounts",
+    "product": "platinum_plus_account",
+    "segment": "personal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_savings_accounts_platinum_plus_account_007": {
+    "domain": "savings_accounts",
+    "product": "platinum_plus_account",
+    "segment": "personal",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_savings_accounts_platinum_plus_account_008": {
+    "domain": "savings_accounts",
+    "product": "platinum_plus_account",
+    "segment": "personal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_savings_accounts_platinum_plus_account_009": {
+    "domain": "savings_accounts",
+    "product": "platinum_plus_account",
+    "segment": "personal",
+    "topics": [
+      "rates",
+      "rewards"
+    ]
+  },
+  "doc_savings_accounts_silver_account_001": {
+    "domain": "savings_accounts",
+    "product": "silver_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_silver_account_002": {
+    "domain": "savings_accounts",
+    "product": "silver_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_silver_account_003": {
+    "domain": "savings_accounts",
+    "product": "silver_account",
+    "segment": "personal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_savings_accounts_silver_account_004": {
+    "domain": "savings_accounts",
+    "product": "silver_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_silver_account_005": {
+    "domain": "savings_accounts",
+    "product": "silver_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_silver_account_006": {
+    "domain": "savings_accounts",
+    "product": "silver_account",
+    "segment": "personal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_savings_accounts_silver_account_007": {
+    "domain": "savings_accounts",
+    "product": "silver_account",
+    "segment": "personal",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_savings_accounts_silver_account_008": {
+    "domain": "savings_accounts",
+    "product": "silver_account",
+    "segment": "personal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_savings_accounts_silver_account_009": {
+    "domain": "savings_accounts",
+    "product": "silver_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview",
+      "rewards"
+    ]
+  },
+  "doc_savings_accounts_silver_plus_account_001": {
+    "domain": "savings_accounts",
+    "product": "silver_plus_account",
+    "segment": "personal",
+    "topics": [
+      "eligibility",
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_silver_plus_account_002": {
+    "domain": "savings_accounts",
+    "product": "silver_plus_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_silver_plus_account_003": {
+    "domain": "savings_accounts",
+    "product": "silver_plus_account",
+    "segment": "personal",
+    "topics": [
+      "fees"
+    ]
+  },
+  "doc_savings_accounts_silver_plus_account_004": {
+    "domain": "savings_accounts",
+    "product": "silver_plus_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_silver_plus_account_005": {
+    "domain": "savings_accounts",
+    "product": "silver_plus_account",
+    "segment": "personal",
+    "topics": [
+      "product_overview"
+    ]
+  },
+  "doc_savings_accounts_silver_plus_account_006": {
+    "domain": "savings_accounts",
+    "product": "silver_plus_account",
+    "segment": "personal",
+    "topics": [
+      "rates"
+    ]
+  },
+  "doc_savings_accounts_silver_plus_account_007": {
+    "domain": "savings_accounts",
+    "product": "silver_plus_account",
+    "segment": "personal",
+    "topics": [
+      "limits",
+      "transactions"
+    ]
+  },
+  "doc_savings_accounts_silver_plus_account_008": {
+    "domain": "savings_accounts",
+    "product": "silver_plus_account",
+    "segment": "personal",
+    "topics": [
+      "transfers"
+    ]
+  },
+  "doc_savings_accounts_silver_plus_account_009": {
+    "domain": "savings_accounts",
+    "product": "silver_plus_account",
+    "segment": "personal",
+    "topics": [
+      "rates",
+      "rewards"
+    ]
+  }
+}

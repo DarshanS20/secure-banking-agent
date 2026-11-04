@@ -1,8 +1,9 @@
 from enum import StrEnum
+from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
-from app.schemas.retrieval import KnowledgeReference
+from app.schemas.retrieval import MAX_SEARCH_RESULTS, KnowledgeReference
 
 
 class ConversationRole(StrEnum):
@@ -20,12 +21,13 @@ class ChatMessage(BaseModel):
 
 
 class ChatRequest(BaseModel):
-    """Stateless chat invocation with complete, untrusted message history."""
+    """Untrusted chat input with an optional server-owned conversation handle."""
 
     model_config = ConfigDict(extra="forbid", frozen=True)
 
     messages: tuple[ChatMessage, ...] = Field(min_length=1, max_length=50)
-    top_k: int = Field(default=5, ge=1, le=5)
+    top_k: int = Field(default=MAX_SEARCH_RESULTS, ge=1, le=MAX_SEARCH_RESULTS)
+    conversation_id: UUID | None = None
 
     @model_validator(mode="after")
     def validate_history(self) -> "ChatRequest":
@@ -87,3 +89,4 @@ class ChatResponse(BaseModel):
     usage: ChatUsage = Field(default_factory=ChatUsage)
     approval: ApprovalRequest | None = None
     payment_run_id: str | None = None
+    conversation_id: UUID | None = None
